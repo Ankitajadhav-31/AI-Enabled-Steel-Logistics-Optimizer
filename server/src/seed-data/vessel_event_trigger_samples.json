@@ -1,0 +1,44 @@
+[
+  {
+    "triggerId": "EVT-1001",
+    "vesselId": "MV_PACIFIC_01",
+    "voyageNo": "VP2541",
+    "currentPort": "PARADIP",
+    "plannedNextPort": "HALDIA",
+    "eta": "2025-02-15T18:00:00Z",
+    "reason": "Severe weather forecast (cyclonic swell) - port likely closed for 18+ hours",
+    "vesselDraftM": 17.5,
+    "parcelTons": 53000,
+    "priority": "HIGH",
+    "reportedAt": "2025-02-14T10:12:00Z",
+    "notes": "Forecasted wind 45-55 knots, advisories show pre-berthing risk > 70%"
+  },
+  {
+    "triggerId": "EVT-1002",
+    "vesselId": "MV_OCEAN_STAR",
+    "voyageNo": "OS-874",
+    "currentPort": "AT SEA - 80NM",
+    "plannedNextPort": "VIZAG",
+    "eta": "2025-02-16T04:00:00Z",
+    "reason": "Unexpected berth congestion at Vizag (multiple vessels ahead); predicted waiting may be >48 hours",
+    "vesselDraftM": 17.9,
+    "parcelTons": 60000,
+    "priority": "MEDIUM",
+    "reportedAt": "2025-02-15T03:00:00Z",
+    "notes": "Available alternate: Gangavaram (slightly longer steaming + rail delta)"
+  },
+  {
+    "triggerId": "EVT-1003",
+    "vesselId": "MV_EASTERN_HORN",
+    "voyageNo": "EH-221",
+    "currentPort": "GANGAVARAM",
+    "plannedNextPort": "HALDIA",
+    "eta": "2025-02-18T12:00:00Z",
+    "reason": "Haldia berth unavailable due to maintenance; expected 72h delay",
+    "vesselDraftM": 16.8,
+    "parcelTons": 45000,
+    "priority": "HIGH",
+    "reportedAt": "2025-02-17T08:00:00Z",
+    "notes": "Consider partial discharge at Gangavaram + tranship remainder"
+  }
+]

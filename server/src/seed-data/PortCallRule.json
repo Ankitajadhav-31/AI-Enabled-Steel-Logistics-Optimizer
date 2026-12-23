@@ -1,0 +1,34 @@
+[
+  {
+    "ruleId": "PCR-001",
+    "name": "Default Global Port Calls",
+    "maxPortCalls": 2,
+    "scope": {
+      "lanes": ["AUS-IND", "SA-IND"],
+      "vesselTypes": [],
+      "portCodes": []
+    },
+    "overridable": true,
+    "penaltyInr": 150000,
+    "enforcement": "HARD",
+    "priority": 100,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Global default for most carriers."
+  },
+  {
+    "ruleId": "PCR-002",
+    "name": "Haldia Constrained Ports",
+    "maxPortCalls": 2,
+    "scope": {
+      "lanes": ["AUS-IND"],
+      "vesselTypes": ["CAPE", "PANAMAX"],
+      "portCodes": []
+    },
+    "overridable": false,
+    "penaltyInr": 0,
+    "enforcement": "HARD",
+    "priority": 200,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Haldia cannot be re-ordered for these vessel types due to tidal / rake constraints."
+  }
+]

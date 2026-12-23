@@ -1,0 +1,78 @@
+[
+  {
+    "specId": "SPEC-PLANT-A-COAL",
+    "plantId": "PLANT_A",
+    "productType": "COAL",
+    "propertyConstraints": {
+      "ash_pct": { "max": 12.0 },
+      "cv_kcal_kg": { "min": 6500 },
+      "sulfur_pct": { "max": 0.8 },
+      "moisture_pct": { "max": 12.0 }
+    },
+    "blendAllowed": true,
+    "blendRulesRef": null,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true,
+    "notes": "Primary blast-furnace coking coal demand with low ash and high CV requirement."
+  },
+  {
+    "specId": "SPEC-PLANT-B-COAL",
+    "plantId": "PLANT_B",
+    "productType": "COAL",
+    "propertyConstraints": {
+      "ash_pct": { "max": 14.0 },
+      "cv_kcal_kg": { "min": 6200 },
+      "sulfur_pct": { "max": 1.0 },
+      "moisture_pct": { "max": 12.0 }
+    },
+    "blendAllowed": true,
+    "blendRulesRef": null,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true,
+    "notes": "Secondary blast-furnace feed accepting slightly higher ash."
+  },
+  {
+    "specId": "SPEC-PLANT-C-LIMESTONE",
+    "plantId": "PLANT_C",
+    "productType": "LIMESTONE",
+    "propertyConstraints": {
+      "caO_pct": { "min": 52.0 },
+      "purity_pct": { "min": 92.0 },
+      "siO2_pct": { "max": 3.0 }
+    },
+    "blendAllowed": false,
+    "blendRulesRef": null,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true,
+    "notes": "High-purity limestone required for sintering; blends not permitted."
+  },
+  {
+    "specId": "SPEC-PLANT-D-COAL",
+    "plantId": "PLANT_D",
+    "productType": "COAL",
+    "propertyConstraints": {
+      "ash_pct": { "max": 13.0 },
+      "cv_kcal_kg": { "min": 6400 },
+      "sulfur_pct": { "max": 0.9 },
+      "moisture_pct": { "max": 12.0 }
+    },
+    "blendAllowed": true,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true,
+    "notes": "Third plant with moderate quality requirements."
+  },
+  {
+    "specId": "SPEC-PLANT-E-LIMESTONE",
+    "plantId": "PLANT_E",
+    "productType": "LIMESTONE",
+    "propertyConstraints": {
+      "caO_pct": { "min": 50.0 },
+      "purity_pct": { "min": 90.0 },
+      "siO2_pct": { "max": 4.0 }
+    },
+    "blendAllowed": true,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true,
+    "notes": "Limestone for flux; small blending allowed with similar purity sources."
+  }
+]

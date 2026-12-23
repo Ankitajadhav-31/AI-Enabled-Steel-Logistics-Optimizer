@@ -1,0 +1,136 @@
+[
+  {
+    "ruleId": "R-HALDIA-SECOND-001",
+    "name": "Haldia must not be first call (Haldia-second)",
+    "description": "If a vessel plan includes HALDIA and its callOrder == 1 then violate.",
+    "type": "SEQUENCE_RULE",
+    "scope": "PLAN",
+    "enabled": true,
+    "severityDefault": "CRITICAL",
+    "cooldownMins": 60,
+    "escalation": [{ "role": "MANAGER", "afterMinutes": 5, "autoNotify": true }],
+    "expression": {
+      "and": [
+        { "exists": { "lhs": "planSnapshot.vesselCalls" } },
+        { "agg": "exists_call", "metric": "planSnapshot", "op": "==", "rhs": "HALDIA_AS_FIRST" }
+      ]
+    },
+    "createdBy": "system",
+    "createdAt": "2025-02-01T00:00:00Z"
+  },
+  {
+    "ruleId": "R-MAX-PORT-CALLS-001",
+    "name": "Max port calls per vessel",
+    "description": "No vessel should have more than 4 port calls in a single plan.",
+    "type": "OPERATIONAL_LIMIT",
+    "scope": "PLAN",
+    "enabled": true,
+    "severityDefault": "WARN",
+    "cooldownMins": 30,
+    "expression": {
+      "lhs": { "expr": { "agg": "count", "metric": "planSnapshot.vesselCalls[].calls" } },
+      "op": ">",
+      "rhs": 4
+    },
+    "createdBy": "system",
+    "createdAt": "2025-02-01T00:00:00Z"
+  },
+  {
+    "ruleId": "R-MIN-RAKES-DAY-001",
+    "name": "Minimum rakes per day per port",
+    "description": "Ensure daily available rakes at a port >= configured minimum for scheduled discharge days.",
+    "type": "RESOURCE",
+    "scope": "PORT",
+    "enabled": true,
+    "severityDefault": "WARN",
+    "cooldownMins": 120,
+    "expression": {
+      "agg": "min",
+      "metric": "railAvailabilitySnapshot.rakesAvailableByPort[portCode].availableRakes",
+      "windowDays": 1,
+      "op": "<",
+      "rhs": 3
+    },
+    "createdBy": "system",
+    "createdAt": "2025-02-01T00:00:00Z"
+  },
+  {
+    "ruleId": "R-RAIL-RESTRICTION-001",
+    "name": "Rail restriction: avoid night loads for X port",
+    "description": "If port has nightLoadAllowed=false and a scheduled assignment has departure between 22:00-06:00, flag.",
+    "type": "RAIL_RESTRICTION",
+    "scope": "SCHEDULE",
+    "enabled": true,
+    "severityDefault": "WARN",
+    "cooldownMins": 60,
+    "expression": {
+      "and": [
+        { "lhs": "portMeta.nightLoadAllowed", "op": "==", "rhs": false },
+        { "lhs": "assignment.berthWindowStartHour", "op": "<=", "rhs": 6 },
+        { "lhs": "assignment.berthWindowEndHour", "op": ">=", "rhs": 22 }
+      ]
+    },
+    "createdBy": "system",
+    "createdAt": "2025-02-01T00:00:00Z"
+  },
+  {
+    "ruleId": "R-STORAGE-SAFETY-MARGIN-001",
+    "name": "Storage safety margin",
+    "description": "Stock age must not exceed freeStorageDays + safetyMarginDays for port storage.",
+    "type": "STORAGE",
+    "scope": "PORT",
+    "enabled": true,
+    "severityDefault": "WARN",
+    "cooldownMins": 180,
+    "expression": {
+      "lhs": {
+        "expr": {
+          "lhs": "stockAgesAtPort[portCode]",
+          "op": "-",
+          "rhs": "portsMaster[portCode].freeStorageDays"
+        }
+      },
+      "op": ">",
+      "rhs": 7
+    },
+    "createdBy": "system",
+    "createdAt": "2025-02-01T00:00:00Z"
+  },
+  {
+    "ruleId": "R-DELAY-TRIGGER-APPROVAL-001",
+    "name": "Delay threshold to trigger approval",
+    "description": "If predicted ETA drift > 12h then require manager approval to activate plan.",
+    "type": "APPROVAL_TRIGGER",
+    "scope": "PLAN",
+    "enabled": true,
+    "severityDefault": "WARN",
+    "cooldownMins": 30,
+    "expression": {
+      "agg": "max",
+      "metric": "predictedEtaDriftHours",
+      "windowHours": 24,
+      "op": ">",
+      "rhs": 12
+    },
+    "createdBy": "system",
+    "createdAt": "2025-02-01T00:00:00Z"
+  },
+  {
+    "ruleId": "R-AUTO-APPROVE-THRESHOLD-001",
+    "name": "Auto-approve cost threshold",
+    "description": "Auto-approve plan versions where computed cost delta percent <= 2% and cost delta INR <= 50000",
+    "type": "APPROVAL_POLICY",
+    "scope": "PLAN",
+    "enabled": true,
+    "severityDefault": "INFO",
+    "cooldownMins": 0,
+    "expression": {
+      "and": [
+        { "lhs": "costDeltaPercent", "op": "<=", "rhs": 2 },
+        { "lhs": "costDeltaInr", "op": "<=", "rhs": 50000 }
+      ]
+    },
+    "createdBy": "system",
+    "createdAt": "2025-02-01T00:00:00Z"
+  }
+]

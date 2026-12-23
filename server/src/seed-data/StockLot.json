@@ -1,0 +1,62 @@
+[
+  {
+    "lotId": "LOT-PAR-20250105-001",
+    "portCode": "PARADIP",
+    "arrivalAtPort": "2025-01-05T03:30:00Z",
+    "tons": 25000,
+    "qualityGrade": "PCI-6",
+    "supplier": "AUS_SUPPLIER_1",
+    "vesselId": "MV_BULK_PACIFIC",
+    "usedTons": 0,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-05T04:00:00Z"
+  },
+  {
+    "lotId": "LOT-PAR-20250120-002",
+    "portCode": "PARADIP",
+    "arrivalAtPort": "2025-01-20T06:10:00Z",
+    "tons": 30000,
+    "qualityGrade": "PCI-5",
+    "supplier": "AUS_SUPPLIER_2",
+    "vesselId": "MV_OCEAN_STAR",
+    "usedTons": 0,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-20T06:30:00Z"
+  },
+  {
+    "lotId": "LOT-HAL-20250128-001",
+    "portCode": "HALDIA",
+    "arrivalAtPort": "2025-01-28T11:20:00Z",
+    "tons": 18000,
+    "qualityGrade": "PCI-4",
+    "supplier": "AUS_SUPPLIER_3",
+    "vesselId": "MV_EASTERN_HORN",
+    "usedTons": 0,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-28T11:50:00Z"
+  },
+  {
+    "lotId": "LOT-VZG-20250201-001",
+    "portCode": "VIZAG",
+    "arrivalAtPort": "2025-02-01T09:15:00Z",
+    "tons": 22000,
+    "qualityGrade": "PCI-6",
+    "supplier": "AUS_SUPPLIER_1",
+    "vesselId": "MV_SOUTH_SUMMIT",
+    "usedTons": 0,
+    "status": "AVAILABLE",
+    "createdAt": "2025-02-01T09:45:00Z"
+  },
+  {
+    "lotId": "LOT-GAN-20250101-001",
+    "portCode": "GANGAVARAM",
+    "arrivalAtPort": "2025-01-01T05:00:00Z",
+    "tons": 15000,
+    "qualityGrade": "PCI-3",
+    "supplier": "AUS_SUPPLIER_4",
+    "vesselId": "MV_NORTH_STAR",
+    "usedTons": 0,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-01T05:30:00Z"
+  }
+]

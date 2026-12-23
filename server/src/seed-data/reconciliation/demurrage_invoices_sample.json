@@ -1,0 +1,26 @@
+[
+  {
+    "invoiceId": "INV-PAR-2541-01",
+    "supplier": "PARADIP_PORT",
+    "vesselId": "MV_PACIFIC_01",
+    "portCode": "PARADIP",
+    "periodStart": "2025-02-15T22:45:00Z",
+    "periodEnd": "2025-02-16T21:00:00Z",
+    "claimedInr": 1500000,
+    "acceptedInr": null,
+    "status": "CLAIMED",
+    "evidenceFiles": ["claim_pdf_paradip_2541.pdf"]
+  },
+  {
+    "invoiceId": "INV-VIZ-0874-01",
+    "supplier": "VIZAG_PORT",
+    "vesselId": "MV_OCEAN_STAR",
+    "portCode": "VIZAG",
+    "periodStart": "2025-02-16T06:00:00Z",
+    "periodEnd": "2025-02-17T08:00:00Z",
+    "claimedInr": 1200000,
+    "acceptedInr": null,
+    "status": "CLAIMED",
+    "evidenceFiles": []
+  }
+]

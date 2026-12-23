@@ -1,0 +1,11 @@
+{
+  "bunkerUsdPerTon": 420,
+  "steamingConsumptionTonPerDayPerCapesize": 60,
+  "steamingSpeedKn": 12.5,
+  "extraSteamingCostPerNmUsd": 0.85,
+  "exchangeRateUsdToInr": 83.5,
+  "demurrageRatePerDayUsd": 18000,
+  "transhipCostPerTonUsd": 1.45,
+  "storageRatePerTonPerDayInr": 25,
+  "safetyMarginHours": 4
+}

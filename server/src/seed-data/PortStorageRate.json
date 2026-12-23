@@ -1,0 +1,42 @@
+[
+  {
+    "portCode": "PARADIP",
+    "storagePerTonPerDayInr": 1.85,
+    "freeStorageDays": 3,
+    "overflowPenaltyPerTonPerDayInr": 5.5,
+    "capacityTons": 300000,
+    "handlingIncluded": true,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Paradip bulk yard typical storage charge (INR/ton/day)"
+  },
+  {
+    "portCode": "HALDIA",
+    "storagePerTonPerDayInr": 2.10,
+    "freeStorageDays": 2,
+    "overflowPenaltyPerTonPerDayInr": 6.5,
+    "capacityTons": 180000,
+    "handlingIncluded": false,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Haldia tends to have higher storage due to limited yard space"
+  },
+  {
+    "portCode": "VIZAG",
+    "storagePerTonPerDayInr": 1.95,
+    "freeStorageDays": 3,
+    "overflowPenaltyPerTonPerDayInr": 5.0,
+    "capacityTons": 220000,
+    "handlingIncluded": true,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Vizag port yard typical rates"
+  },
+  {
+    "portCode": "GANGAVARAM",
+    "storagePerTonPerDayInr": 1.80,
+    "freeStorageDays": 4,
+    "overflowPenaltyPerTonPerDayInr": 4.8,
+    "capacityTons": 200000,
+    "handlingIncluded": true,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Gangavaram offers slightly lower storage rates"
+  }
+]

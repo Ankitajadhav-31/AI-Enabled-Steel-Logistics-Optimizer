@@ -1,0 +1,50 @@
+[
+  {
+    "code": "GLOBAL_MAX_PORT_CALLS",
+    "description": "Default maximum number of port calls per vessel in a single voyage",
+    "value": 2,
+    "enforcement": "HARD",
+    "scope": "GLOBAL",
+    "penaltyInr": 0,
+    "overridable": true,
+    "emergencyOverrideAllowed": false,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Default policy: vessel should not call more than 2 discharge ports in the Indian east coast leg."
+  },
+  {
+    "code": "HALDIA_SEQUENCING",
+    "description": "Haldia must be second in sequence if included in multi-port call",
+    "value": "HALDIA_SECOND",
+    "enforcement": "HARD",
+    "scope": "PORT_SEQUENCING",
+    "penaltyInr": 0,
+    "overridable": false,
+    "emergencyOverrideAllowed": true,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Strict sequencing required due to tidal and rail constraints."
+  },
+  {
+    "code": "MAX_PORT_CALLS_PANAMAX",
+    "description": "Max port calls override for Panamax vessels",
+    "value": 2,
+    "enforcement": "HARD",
+    "scope": "VESSEL_TYPE:PANAMAX",
+    "penaltyInr": 0,
+    "overridable": true,
+    "emergencyOverrideAllowed": false,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Panamax max ports limited by port infrastructure and lease agreements."
+  },
+  {
+    "code": "SOFT_PORT_CALL_PENALTY",
+    "description": "Penalty applied per extra port call if soft rule used",
+    "value": 150000,
+    "enforcement": "SOFT",
+    "scope": "GLOBAL",
+    "penaltyInr": 150000,
+    "overridable": true,
+    "emergencyOverrideAllowed": false,
+    "effectiveFrom": "2024-01-01",
+    "notes": "INR penalty added to objective if optimizer allows extra port call under SOFT rule."
+  }
+]

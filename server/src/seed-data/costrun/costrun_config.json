@@ -1,0 +1,16 @@
+{
+  "retentionDays": 730,
+  "archiveAfterDays": 365,
+  "auditRetentionYears": 7,
+  "reconcileCron": "0 3 * * *",
+  "s3ArchiveBucket": "org-steelco-costruns-archive",
+  "exportFormats": ["csv", "pdf", "json"],
+  "prometheus": {
+    "enabled": true,
+    "metricsPrefix": "costrun"
+  },
+  "cacheConfig": {
+    "runDetailsTTL": 300,
+    "reconcileResultsTTL": 600
+  }
+}

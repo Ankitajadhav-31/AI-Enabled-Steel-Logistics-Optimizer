@@ -1,0 +1,98 @@
+[
+  {
+    "vesselId": "MV_PACIFIC_01",
+    "imo": "IMO1234567",
+    "lastPort": "HAYPOINT_AUS",
+    "lastPortDeparture": "2025-02-12T03:00:00Z",
+    "speedKts": 12.0,
+    "avgSpeedLast72h": 11.8,
+    "ballastOrLaden": "LADEN",
+    "previousWaitHours": 12,
+    "vesselType": "CAPE",
+    "dwt": 180000
+  },
+  {
+    "vesselId": "MV_OCEAN_STAR",
+    "imo": "IMO7654321",
+    "lastPort": "DALRYMPLE_BAY",
+    "lastPortDeparture": "2025-02-13T09:00:00Z",
+    "speedKts": 12.8,
+    "avgSpeedLast72h": 12.5,
+    "ballastOrLaden": "LADEN",
+    "previousWaitHours": 6,
+    "vesselType": "CAPE",
+    "dwt": 175000
+  },
+  {
+    "vesselId": "MV_EASTERN_HORN",
+    "imo": "IMO9988776",
+    "lastPort": "BONTANG_IDN",
+    "lastPortDeparture": "2025-02-10T08:00:00Z",
+    "speedKts": 13.2,
+    "avgSpeedLast72h": 13.0,
+    "ballastOrLaden": "LADEN",
+    "previousWaitHours": 0,
+    "vesselType": "PANAMAX",
+    "dwt": 75000
+  },
+  {
+    "vesselId": "MV_SOUTH_SUMMIT",
+    "imo": "IMO5566778",
+    "lastPort": "HAYPOINT_AUS",
+    "lastPortDeparture": "2025-02-11T06:00:00Z",
+    "speedKts": 11.5,
+    "avgSpeedLast72h": 11.2,
+    "ballastOrLaden": "LADEN",
+    "previousWaitHours": 4,
+    "vesselType": "PANAMAX",
+    "dwt": 72000
+  },
+  {
+    "vesselId": "MV_PACIFIC_02",
+    "imo": "IMO1234568",
+    "lastPort": "HAYPOINT_AUS",
+    "lastPortDeparture": "2025-01-27T05:00:00Z",
+    "speedKts": 12.2,
+    "avgSpeedLast72h": 12.0,
+    "ballastOrLaden": "LADEN",
+    "previousWaitHours": 8,
+    "vesselType": "CAPE",
+    "dwt": 178000
+  },
+  {
+    "vesselId": "MV_NORTH_STAR",
+    "imo": "IMO3344556",
+    "lastPort": "NEWCASTLE_AUS",
+    "lastPortDeparture": "2025-02-07T10:00:00Z",
+    "speedKts": 13.0,
+    "avgSpeedLast72h": 12.8,
+    "ballastOrLaden": "LADEN",
+    "previousWaitHours": 2,
+    "vesselType": "PANAMAX",
+    "dwt": 74000
+  },
+  {
+    "vesselId": "MV_BLUE_HORIZON",
+    "imo": "IMO7788990",
+    "lastPort": "RICHARDS_BAY",
+    "lastPortDeparture": "2025-02-15T08:00:00Z",
+    "speedKts": 11.8,
+    "avgSpeedLast72h": 11.5,
+    "ballastOrLaden": "LADEN",
+    "previousWaitHours": 10,
+    "vesselType": "CAPE",
+    "dwt": 185000
+  },
+  {
+    "vesselId": "MV_GOLDEN_WAVE",
+    "imo": "IMO4455667",
+    "lastPort": "GLADSTONE_AUS",
+    "lastPortDeparture": "2025-02-18T12:00:00Z",
+    "speedKts": 12.5,
+    "avgSpeedLast72h": 12.3,
+    "ballastOrLaden": "LADEN",
+    "previousWaitHours": 5,
+    "vesselType": "PANAMAX",
+    "dwt": 76000
+  }
+]

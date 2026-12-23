@@ -1,0 +1,143 @@
+[
+  {
+    "runId": "RUN-20250210-0001",
+    "runType": "BASELINE",
+    "runTimestamp": "2025-02-10T08:00:00Z",
+    "optimizerVersion": "optimizer@1.12.0",
+    "inputSnapshot": {
+      "planId": "PLAN-BASE-20250210",
+      "planVersionId": "PLAN-BASE-20250210-v1",
+      "vesselCalls": [
+        {
+          "vesselId": "MV_PACIFIC_01",
+          "eta": "2025-02-15T18:00:00Z",
+          "calls": [
+            { "portCode": "PARADIP", "dischargeTons": 30000 },
+            { "portCode": "HALDIA", "dischargeTons": 23000 }
+          ]
+        }
+      ]
+    },
+    "baseCostBreakdown": {
+      "totalCostInr": 55700000,
+      "components": {
+        "oceanFreightInr": 30000000,
+        "portHandlingInr": 7000000,
+        "railwayFreightInr": 12000000,
+        "demurrageInr": 5000000,
+        "storageInr": 1200000,
+        "otherInr": 100000
+      }
+    },
+    "resultCostBreakdown": null,
+    "perVesselBreakdown": [],
+    "runDurationMs": 0,
+    "runStatus": "SUCCESS",
+    "runnerUser": "system",
+    "runnerRole": "SYSTEM",
+    "tags": ["baseline"],
+    "provenance": {
+      "gitSha": "a1b2c3d",
+      "packageVersion": "1.0.0"
+    },
+    "archived": false
+  },
+  {
+    "runId": "RUN-20250211-1010",
+    "runType": "SENSITIVITY",
+    "runTimestamp": "2025-02-11T10:10:00Z",
+    "optimizerVersion": "optimizer@1.12.0",
+    "inputSnapshot": {
+      "planId": "PLAN-BASE-20250210",
+      "paramSweeps": [
+        { "paramName": "ETA_shift_hours", "type": "list", "values": [-12, 0, 12] },
+        { "paramName": "rake_delta", "type": "list", "values": [-1, 0, 1] }
+      ]
+    },
+    "baseCostBreakdown": {
+      "totalCostInr": 154200000,
+      "components": {
+        "oceanFreightInr": 82000000,
+        "portHandlingInr": 18500000,
+        "railwayFreightInr": 32000000,
+        "demurrageInr": 12000000,
+        "storageInr": 3150000,
+        "otherInr": 500000
+      }
+    },
+    "resultCostBreakdown": {
+      "totalCostInr": 156150000,
+      "components": {
+        "oceanFreightInr": 82300000,
+        "portHandlingInr": 18650000,
+        "railwayFreightInr": 32200000,
+        "demurrageInr": 12500000,
+        "storageInr": 3300000,
+        "otherInr": 500000
+      }
+    },
+    "perVesselBreakdown": [
+      { "vesselId": "MV_PACIFIC_01", "totalInr": 56000000 },
+      { "vesselId": "MV_OCEAN_STAR", "totalInr": 62400000 },
+      { "vesselId": "MV_EASTERN_HORN", "totalInr": 37750000 }
+    ],
+    "runDurationMs": 122000,
+    "runStatus": "SUCCESS",
+    "runnerUser": "u_planner_002",
+    "runnerRole": "PLANNER",
+    "tags": ["sensitivity", "eta-sweep"],
+    "linkedScenarioIds": ["SCN-001", "SCN-002", "SCN-003"],
+    "provenance": {
+      "gitSha": "a1b2c3d",
+      "packageVersion": "1.0.0"
+    },
+    "archived": false
+  },
+  {
+    "runId": "RUN-20250212-0705",
+    "runType": "CONTINGENCY",
+    "runTimestamp": "2025-02-12T07:05:00Z",
+    "optimizerVersion": "optimizer@1.12.0",
+    "inputSnapshot": {
+      "planId": "PLAN-BASE-20250210",
+      "candidate": {
+        "type": "DIVERT",
+        "divertTo": "GANGAVARAM",
+        "extraSteamingNm": 120
+      }
+    },
+    "baseCostBreakdown": {
+      "totalCostInr": 55700000,
+      "components": {
+        "oceanFreightInr": 30000000,
+        "portHandlingInr": 7000000,
+        "railwayFreightInr": 12000000,
+        "demurrageInr": 5000000,
+        "storageInr": 1200000
+      }
+    },
+    "resultCostBreakdown": {
+      "totalCostInr": 60350000,
+      "components": {
+        "oceanFreightInr": 30500000,
+        "portHandlingInr": 7600000,
+        "railwayFreightInr": 12800000,
+        "demurrageInr": 7200000,
+        "storageInr": 1700000
+      }
+    },
+    "perVesselBreakdown": [
+      { "vesselId": "MV_EASTERN_HORN", "totalInr": 46000000 }
+    ],
+    "runDurationMs": 78000,
+    "runStatus": "SUCCESS",
+    "runnerUser": "u_planner_001",
+    "runnerRole": "PLANNER",
+    "tags": ["divert", "urgent"],
+    "provenance": {
+      "gitSha": "a1b2c3d",
+      "packageVersion": "1.0.0"
+    },
+    "archived": false
+  }
+]

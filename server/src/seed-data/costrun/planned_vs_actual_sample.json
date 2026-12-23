@@ -1,0 +1,62 @@
+[
+  {
+    "recordId": "PAR-20250220-0001",
+    "planVersionId": "PLAN-BASE-20250210-v2",
+    "costRunId": "RUN-20250211-1010",
+    "planned": {
+      "costBreakdown": {
+        "totalCostInr": 56920000,
+        "components": {
+          "oceanFreightInr": 30300000,
+          "portHandlingInr": 7400000,
+          "railwayFreightInr": 12200000,
+          "demurrageInr": 5400000,
+          "storageInr": 1300000
+        }
+      },
+      "etas": [
+        { "vesselId": "MV_PACIFIC_01", "plannedEta": "2025-02-16T06:00:00Z" }
+      ],
+      "rakes": [
+        { "portCode": "PARADIP", "plannedRakes": 7 }
+      ]
+    },
+    "actual": {
+      "costBreakdown": {
+        "totalCostInr": 57250000,
+        "components": {
+          "oceanFreightInr": 30350000,
+          "portHandlingInr": 7500000,
+          "railwayFreightInr": 12200000,
+          "demurrageInr": 5600000,
+          "storageInr": 1400000
+        }
+      },
+      "atas": [
+        { "vesselId": "MV_PACIFIC_01", "ata": "2025-02-16T12:30:00Z" }
+      ],
+      "actualRakes": [
+        { "portCode": "PARADIP", "actualRakes": 8 }
+      ],
+      "demurrageEvents": [
+        {
+          "vesselId": "MV_PACIFIC_01",
+          "portCode": "PARADIP",
+          "hoursWaited": 6,
+          "chargedInr": 200000
+        }
+      ]
+    },
+    "variance": {
+      "totalDeltaInr": 330000,
+      "pctDelta": 0.58,
+      "drivers": [
+        { "driver": "demurrage", "deltaInr": 200000 },
+        { "driver": "portHandling", "deltaInr": 100000 },
+        { "driver": "storage", "deltaInr": 30000 }
+      ]
+    },
+    "reconciledAt": "2025-02-20T09:00:00Z",
+    "reconciledBy": "u_auditor"
+  }
+]

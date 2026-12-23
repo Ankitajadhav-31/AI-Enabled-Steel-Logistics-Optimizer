@@ -1,0 +1,17 @@
+{
+  "PARADIP": {
+    "meanHours": 18,
+    "stdHours": 12,
+    "p90": 36
+  },
+  "VIZAG": {
+    "meanHours": 14,
+    "stdHours": 9,
+    "p90": 30
+  },
+  "HALDIA": {
+    "meanHours": 28,
+    "stdHours": 20,
+    "p90": 60
+  }
+}

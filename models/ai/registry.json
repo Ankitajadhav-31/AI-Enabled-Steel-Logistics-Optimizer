@@ -1,0 +1,111 @@
+[
+  {
+    "version": "port_delay_xgb-20251130T125608Z",
+    "name_base": "port_delay_xgb",
+    "trained_at": "2025-11-30T12:56:08Z",
+    "model_path": "models\\ai\\port_delay_xgb-20251130T125608Z.model.joblib",
+    "preprocessor_path": "models\\ai\\port_delay_xgb-20251130T125608Z.preprocessor.joblib",
+    "features": [
+      "parcelTons",
+      "vesselType",
+      "prevPortDelayHours",
+      "berthOccupancyPct",
+      "portCongestionScore",
+      "avgDischargeRateTpd",
+      "craneAvailabilityPct",
+      "month",
+      "dayOfWeek",
+      "windMaxKts_24h",
+      "waveMaxM_24h",
+      "visibilityAvgKm_24h"
+    ],
+    "metrics": {
+      "mae": 3.78495454788208,
+      "rmse": 4.312144883538377,
+      "r2": -17.594593496626203
+    },
+    "feature_importance": [
+      {
+        "feature": "berthOccupancyPct",
+        "importance": 0.5304802060127258
+      },
+      {
+        "feature": "parcelTons",
+        "importance": 0.23633261024951935
+      },
+      {
+        "feature": "month",
+        "importance": 0.06691144406795502
+      },
+      {
+        "feature": "craneAvailabilityPct",
+        "importance": 0.056820083409547806
+      },
+      {
+        "feature": "vesselType",
+        "importance": 0.05611870810389519
+      },
+      {
+        "feature": "prevPortDelayHours",
+        "importance": 0.026960330083966255
+      },
+      {
+        "feature": "portCongestionScore",
+        "importance": 0.02621549181640148
+      },
+      {
+        "feature": "avgDischargeRateTpd",
+        "importance": 0.0001610423787496984
+      },
+      {
+        "feature": "dayOfWeek",
+        "importance": 0.0
+      },
+      {
+        "feature": "windMaxKts_24h",
+        "importance": 0.0
+      }
+    ]
+  },
+  {
+    "version": "demurrage_xgb-20251130T125608Z",
+    "name_base": "demurrage_xgb",
+    "trained_at": "2025-11-30T12:56:08Z",
+    "model_path": "models\\ai\\demurrage_xgb-20251130T125608Z.model.joblib",
+    "preprocessor_path": "models\\ai\\demurrage_xgb-20251130T125608Z.preprocessor.joblib",
+    "features": [
+      "predictedWaitHours",
+      "parcelTons",
+      "vesselType",
+      "berthOccupancyPct",
+      "portCongestionScore"
+    ],
+    "metrics": {
+      "mae": 5527.53857421875,
+      "rmse": 5671.413830703641,
+      "r2": -24.414269502496037
+    },
+    "feature_importance": [
+      {
+        "feature": "vesselType",
+        "importance": 0.6500672698020935
+      },
+      {
+        "feature": "berthOccupancyPct",
+        "importance": 0.23056896030902863
+      },
+      {
+        "feature": "parcelTons",
+        "importance": 0.08277823776006699
+      },
+      {
+        "feature": "predictedWaitHours",
+        "importance": 0.0365854874253273
+      },
+      {
+        "feature": "portCongestionScore",
+        "importance": 0.0
+      }
+    ]
+  }
+]

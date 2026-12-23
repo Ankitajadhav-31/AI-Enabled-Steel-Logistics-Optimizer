@@ -1,0 +1,52 @@
+[
+  {
+    "contextId": "CTX-PLAN-BASE-20250210-v2",
+    "contextType": "PLAN",
+    "planId": "PLAN-BASE-20250210",
+    "versionId": "PLAN-BASE-20250210-v2",
+    "planSnapshot": {
+      "vesselCalls": [
+        {
+          "vesselId": "MV_PACIFIC_01",
+          "calls": [
+            { "portCode": "HALDIA", "callOrder": 1, "dischargeTons": 32000 }
+          ]
+        }
+      ]
+    },
+    "railAvailabilitySnapshot": {
+      "HALDIA": { "availableRakes": 4 }
+    },
+    "portsMaster": [
+      { "code": "HALDIA", "freeStorageDays": 5 }
+    ],
+    "predictedEtaDriftHours": {
+      "MV_PACIFIC_01": 14
+    },
+    "stockAgesAtPort": {
+      "HALDIA": 12
+    },
+    "costDeltaPercent": 2.5,
+    "costDeltaInr": 60000,
+    "createdAt": "2025-02-11T10:45:00Z"
+  },
+  {
+    "contextId": "CTX-PLAN-VALID-001",
+    "contextType": "PLAN",
+    "planId": "PLAN-VALID-001",
+    "planSnapshot": {
+      "vesselCalls": [
+        {
+          "vesselId": "MV_OCEAN_STAR",
+          "calls": [
+            { "portCode": "PARADIP", "callOrder": 1, "dischargeTons": 45000 },
+            { "portCode": "HALDIA", "callOrder": 2, "dischargeTons": 15000 }
+          ]
+        }
+      ]
+    },
+    "costDeltaPercent": 1.5,
+    "costDeltaInr": 35000,
+    "createdAt": "2025-02-11T11:00:00Z"
+  }
+]

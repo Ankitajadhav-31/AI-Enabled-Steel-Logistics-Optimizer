@@ -1,0 +1,147 @@
+# Dependencies
+node_modules/
+*/node_modules/
+client/node_modules/
+server/node_modules/
+package-lock.json
+*/package-lock.json
+
+# Documentation files (auto-generated/temporary)
+*_COMPLETE.md
+*_FIXED.md
+*_STATUS.md
+*_READY.md
+*_SUCCESS.md
+*_SUMMARY.md
+*_GUIDE.md
+*_IMPLEMENTATION.md
+*_QUICK_START.md
+SESSION_*.md
+FINAL_*.md
+FIX_*.md
+DEBUG_*.md
+MOBILE_RESPONSIVE_UPDATES.md
+
+# Test files and outputs
+test_*.json
+test-*.js
+test-*.bat
+verify-*.js
+check-*.js
+*.ndjson
+
+# Batch/Script files (development only)
+*.bat
+!START_ALL_SERVICES.bat
+
+# Postman collections
+*.postman_collection.json
+
+# Null files
+$null
+
+# Environment variables (IMPORTANT: Never commit these!)
+.env
+.env.*
+*.env
+.env.local
+.env.development
+.env.production
+.env.test
+client/.env
+server/.env
+**/.env
+
+# Build outputs
+dist/
+build/
+*/dist/
+*/build/
+client/dist/
+client/build/
+
+# Logs (IMPORTANT: Contains sensitive data)
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+server/logs/*.log
+client/logs/*.log
+combined.log
+error.log
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and Editor files
+.vscode/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Uploads and temporary files
+server/uploads/*
+!server/uploads/.gitkeep
+uploads/
+temp/
+tmp/
+*.tmp
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Cache directories
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# Database files (if using local DB)
+*.sqlite
+*.sqlite3
+*.db
+
+# Misc
+*.pem
+*.key
+*.cert
+.npmrc
+.yarnrc
+
+# Production
+/build
+/dist
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env*.local
+
+# Vercel
+.vercel
+
+# Sentry
+.sentryclirc

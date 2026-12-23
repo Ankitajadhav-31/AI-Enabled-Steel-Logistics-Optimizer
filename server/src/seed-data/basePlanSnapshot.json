@@ -1,0 +1,49 @@
+{
+  "planId": "PLAN-BASE-20250210",
+  "name": "Base Dispatch Plan — Feb 10 2025",
+  "createdAt": "2025-02-10T08:00:00Z",
+  "vesselCalls": [
+    {
+      "vesselId": "MV_PACIFIC_01",
+      "voyageNo": "VP2541",
+      "eta": "2025-02-15T18:00:00Z",
+      "etd": "2025-02-17T08:00:00Z",
+      "calls": [
+        { "portCode": "PARADIP", "callOrder": 1, "dischargeTons": 30000 },
+        { "portCode": "HALDIA", "callOrder": 2, "dischargeTons": 23000 }
+      ],
+      "vesselType": "CAPE",
+      "parcelTons": 53000
+    },
+    {
+      "vesselId": "MV_OCEAN_STAR",
+      "voyageNo": "OS-874",
+      "eta": "2025-02-16T04:00:00Z",
+      "etd": "2025-02-18T12:00:00Z",
+      "calls": [
+        { "portCode": "PARADIP", "callOrder": 1, "dischargeTons": 40000 },
+        { "portCode": "VIZAG", "callOrder": 2, "dischargeTons": 20000 }
+      ],
+      "vesselType": "CAPE",
+      "parcelTons": 60000
+    },
+    {
+      "vesselId": "MV_EASTERN_HORN",
+      "voyageNo": "EH-112",
+      "eta": "2025-02-18T09:00:00Z",
+      "etd": "2025-02-20T20:00:00Z",
+      "calls": [
+        { "portCode": "GANGAVARAM", "callOrder": 1, "dischargeTons": 20000 },
+        { "portCode": "HALDIA", "callOrder": 2, "dischargeTons": 22000 }
+      ],
+      "vesselType": "PANAMAX",
+      "parcelTons": 42000
+    }
+  ],
+  "rakeRequirements": [
+    { "portCode": "PARADIP", "requiredRakes": 6, "windowStart": "2025-02-15T00:00:00Z", "windowEnd": "2025-02-18T00:00:00Z" },
+    { "portCode": "HALDIA", "requiredRakes": 4, "windowStart": "2025-02-16T00:00:00Z", "windowEnd": "2025-02-21T00:00:00Z" },
+    { "portCode": "VIZAG", "requiredRakes": 2, "windowStart": "2025-02-16T00:00:00Z", "windowEnd": "2025-02-19T00:00:00Z" }
+  ],
+  "notes": "Baseline plan used for Feb mid-month dispatch; uses current rake allocations and observed ETAs."
+}

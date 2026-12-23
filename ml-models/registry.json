@@ -1,0 +1,26 @@
+[
+  {
+    "name_base": "delay_model_point",
+    "file": "delay_model_point.pkl",
+    "trained_at": "2025-12-03T00:52:07.258640",
+    "version": "1.0.0"
+  },
+  {
+    "name_base": "delay_model_quantiles",
+    "file": "delay_model_quantiles.pkl",
+    "trained_at": "2025-12-03T00:52:07.259640",
+    "version": "1.0.0"
+  },
+  {
+    "name_base": "demurrage_model",
+    "file": "demurrage_model.pkl",
+    "trained_at": "2025-12-03T00:52:07.259640",
+    "version": "1.0.0"
+  },
+  {
+    "name_base": "cost_model",
+    "file": "cost_model.pkl",
+    "trained_at": "2025-12-03T00:52:07.260639",
+    "version": "1.0.0"
+  }
+]

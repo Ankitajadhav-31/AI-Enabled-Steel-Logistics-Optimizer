@@ -1,0 +1,46 @@
+[
+  {
+    "versionId": "R-HALDIA-SECOND-001-v1",
+    "ruleId": "R-HALDIA-SECOND-001",
+    "versionNumber": 1,
+    "author": "u_admin_001",
+    "createdAt": "2025-02-01T00:00:00Z",
+    "expressionSnapshot": {
+      "and": [
+        { "exists": { "lhs": "planSnapshot.vesselCalls" } },
+        { "agg": "exists_call", "metric": "planSnapshot", "op": "==", "rhs": "HALDIA_AS_FIRST" }
+      ]
+    },
+    "notes": "Initial rule requiring Haldia second",
+    "status": "ACTIVE"
+  },
+  {
+    "versionId": "R-AUTO-APPROVE-THRESHOLD-001-v1",
+    "ruleId": "R-AUTO-APPROVE-THRESHOLD-001",
+    "versionNumber": 1,
+    "author": "u_admin_001",
+    "createdAt": "2025-02-01T00:00:00Z",
+    "expressionSnapshot": {
+      "and": [
+        { "lhs": "costDeltaPercent", "op": "<=", "rhs": 2 },
+        { "lhs": "costDeltaInr", "op": "<=", "rhs": 50000 }
+      ]
+    },
+    "notes": "Auto-approve small deltas",
+    "status": "ACTIVE"
+  },
+  {
+    "versionId": "R-MAX-PORT-CALLS-001-v1",
+    "ruleId": "R-MAX-PORT-CALLS-001",
+    "versionNumber": 1,
+    "author": "u_admin_001",
+    "createdAt": "2025-02-01T00:00:00Z",
+    "expressionSnapshot": {
+      "lhs": { "expr": { "agg": "count", "metric": "planSnapshot.vesselCalls[].calls" } },
+      "op": ">",
+      "rhs": 4
+    },
+    "notes": "Max 4 port calls per vessel",
+    "status": "ACTIVE"
+  }
+]

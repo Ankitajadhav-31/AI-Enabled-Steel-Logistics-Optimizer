@@ -1,0 +1,80 @@
+[
+  {
+    "recordId": "ER-20250216-001",
+    "source": "PORT_OPS",
+    "timestamp": "2025-02-16T11:05:00Z",
+    "vesselId": "MV_PACIFIC_01",
+    "voyageNo": "VP2541",
+    "portCode": "PARADIP",
+    "eventType": "START_DISCHARGE",
+    "eventAt": "2025-02-16T00:30:00Z",
+    "measuredTons": null,
+    "referenceDocs": ["stowage_plan_2541.pdf"],
+    "raw": { "note": "port ops start discharge event" }
+  },
+  {
+    "recordId": "ER-20250216-002",
+    "source": "PORT_OPS",
+    "timestamp": "2025-02-16T20:30:00Z",
+    "vesselId": "MV_PACIFIC_01",
+    "voyageNo": "VP2541",
+    "portCode": "PARADIP",
+    "eventType": "END_DISCHARGE",
+    "eventAt": "2025-02-16T10:50:00Z",
+    "measuredTons": 32000,
+    "referenceDocs": ["vessel_tally_2541.csv"],
+    "raw": { "note": "end discharge, actual 32000 tons" }
+  },
+  {
+    "recordId": "ER-20250217-010",
+    "source": "RAIL_OPS",
+    "timestamp": "2025-02-17T07:30:00Z",
+    "vesselId": null,
+    "voyageNo": null,
+    "portCode": "PARADIP",
+    "eventType": "RAIL_LOAD",
+    "eventAt": "2025-02-17T06:00:00Z",
+    "measuredTons": 18000,
+    "referenceDocs": ["rake_manifest_paradip_1702.csv"],
+    "raw": { "note": "rake loads to JAMSHEDPUR_PLANT" }
+  },
+  {
+    "recordId": "ER-20250217-011",
+    "source": "RAIL_OPS",
+    "timestamp": "2025-02-17T08:10:00Z",
+    "vesselId": null,
+    "voyageNo": null,
+    "portCode": "PARADIP",
+    "eventType": "RAIL_LOAD",
+    "eventAt": "2025-02-17T07:00:00Z",
+    "measuredTons": 12000,
+    "referenceDocs": ["rake_manifest_paradip_1702_2.csv"],
+    "raw": { "note": "second rake load to Durgapur" }
+  },
+  {
+    "recordId": "ER-20250217-020",
+    "source": "VSL_TALLY",
+    "timestamp": "2025-02-17T09:00:00Z",
+    "vesselId": "MV_OCEAN_STAR",
+    "voyageNo": "OS-874",
+    "portCode": "VIZAG",
+    "eventType": "END_DISCHARGE",
+    "eventAt": "2025-02-17T06:30:00Z",
+    "measuredTons": 60000,
+    "referenceDocs": ["vessel_tally_0874.csv"],
+    "raw": {}
+  },
+  {
+    "recordId": "ER-20250216-900",
+    "source": "PORT_OPS",
+    "timestamp": "2025-02-16T11:10:00Z",
+    "vesselId": "MV_PACIFIC_01",
+    "voyageNo": "VP2541",
+    "portCode": "PARADIP",
+    "eventType": "BERTH",
+    "eventAt": "2025-02-15T22:45:00Z",
+    "measuredTons": null,
+    "referenceDocs": [],
+    "raw": {}
+  }
+]

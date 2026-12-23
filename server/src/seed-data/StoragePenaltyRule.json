@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Paradip Overflow Alert",
+    "portCode": "PARADIP",
+    "thresholdTons": 280000,
+    "penaltyType": "PER_TON_DAY",
+    "value": 5.5,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Applies when total stock > threshold; penalty INR/ton/day"
+  },
+  {
+    "name": "Haldia Capacity Penalty",
+    "portCode": "HALDIA",
+    "thresholdTons": 170000,
+    "penaltyType": "PERCENTAGE",
+    "value": 0.25,
+    "effectiveFrom": "2024-01-01",
+    "notes": "If above threshold apply 0.25% surcharge on daily storage cost"
+  }
+]

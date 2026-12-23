@@ -1,0 +1,76 @@
+{
+  "planVersions": [
+    {
+      "planId": "PLAN-BASE-20250210",
+      "versionNumber": 1,
+      "versionId": "PLAN-BASE-20250210-v1",
+      "author": "u_planner_001",
+      "createdAt": "2025-02-10T08:00:00Z",
+      "notes": "Initial baseline submission",
+      "planSnapshot": {
+        "planId": "PLAN-BASE-20250210",
+        "vesselCalls": [
+          {
+            "vesselId": "MV_PACIFIC_01",
+            "voyageNo": "VP2541",
+            "eta": "2025-02-15T18:00:00Z",
+            "calls": [
+              { "portCode": "PARADIP", "callOrder": 1, "dischargeTons": 30000 },
+              { "portCode": "HALDIA", "callOrder": 2, "dischargeTons": 23000 }
+            ]
+          }
+        ],
+        "rakeRequirements": [
+          { "portCode": "PARADIP", "requiredRakes": 6 },
+          { "portCode": "HALDIA", "requiredRakes": 4 }
+        ]
+      },
+      "costBreakdown": {
+        "totalCostInr": 55700000,
+        "components": {
+          "oceanFreightInr": 30000000,
+          "portHandlingInr": 7000000,
+          "railwayFreightInr": 12000000,
+          "demurrageInr": 5000000,
+          "storageInr": 1200000
+        }
+      }
+    },
+    {
+      "planId": "PLAN-BASE-20250210",
+      "versionNumber": 2,
+      "versionId": "PLAN-BASE-20250210-v2",
+      "author": "u_planner_002",
+      "createdAt": "2025-02-11T10:30:00Z",
+      "notes": "Adjusted rakes at PARADIP, minor ETA shifts",
+      "planSnapshot": {
+        "planId": "PLAN-BASE-20250210",
+        "vesselCalls": [
+          {
+            "vesselId": "MV_PACIFIC_01",
+            "voyageNo": "VP2541",
+            "eta": "2025-02-16T06:00:00Z",
+            "calls": [
+              { "portCode": "PARADIP", "callOrder": 1, "dischargeTons": 32000 },
+              { "portCode": "HALDIA", "callOrder": 2, "dischargeTons": 21000 }
+            ]
+          }
+        ],
+        "rakeRequirements": [
+          { "portCode": "PARADIP", "requiredRakes": 7 },
+          { "portCode": "HALDIA", "requiredRakes": 3 }
+        ]
+      },
+      "costBreakdown": {
+        "totalCostInr": 56920000,
+        "components": {
+          "oceanFreightInr": 30300000,
+          "portHandlingInr": 7400000,
+          "railwayFreightInr": 12200000,
+          "demurrageInr": 5400000,
+          "storageInr": 1300000
+        }
+      }
+    }
+  ]
+}

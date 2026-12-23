@@ -1,0 +1,62 @@
+[
+  {
+    "code": "PARADIP",
+    "name": "Paradip",
+    "maxDraftM": 18.5,
+    "unloadingRateTPerDay": 28000,
+    "stevedoringRatePerTonInr": 45,
+    "storageCapacityTons": 450000,
+    "freeStorageDays": 7,
+    "railConnectivity": true
+  },
+  {
+    "code": "VIZAG",
+    "name": "Visakhapatnam",
+    "maxDraftM": 18.0,
+    "unloadingRateTPerDay": 24000,
+    "stevedoringRatePerTonInr": 48,
+    "storageCapacityTons": 200000,
+    "freeStorageDays": 5,
+    "railConnectivity": true
+  },
+  {
+    "code": "GANGAVARAM",
+    "name": "Gangavaram",
+    "maxDraftM": 19.0,
+    "unloadingRateTPerDay": 22000,
+    "stevedoringRatePerTonInr": 50,
+    "storageCapacityTons": 120000,
+    "freeStorageDays": 3,
+    "railConnectivity": true
+  },
+  {
+    "code": "HALDIA",
+    "name": "Haldia",
+    "maxDraftM": 9.1,
+    "unloadingRateTPerDay": 15000,
+    "stevedoringRatePerTonInr": 60,
+    "storageCapacityTons": 90000,
+    "freeStorageDays": 5,
+    "railConnectivity": true
+  },
+  {
+    "code": "KOLKATA",
+    "name": "Kolkata",
+    "maxDraftM": 7.0,
+    "unloadingRateTPerDay": 9000,
+    "stevedoringRatePerTonInr": 70,
+    "storageCapacityTons": 40000,
+    "freeStorageDays": 4,
+    "railConnectivity": true
+  },
+  {
+    "code": "GOPALPUR",
+    "name": "Gopalpur",
+    "maxDraftM": 16.5,
+    "unloadingRateTPerDay": 18000,
+    "stevedoringRatePerTonInr": 44,
+    "storageCapacityTons": 60000,
+    "freeStorageDays": 6,
+    "railConnectivity": true
+  }
+]

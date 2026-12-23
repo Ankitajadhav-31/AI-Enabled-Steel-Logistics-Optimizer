@@ -1,0 +1,13 @@
+[
+  {
+    "configId": "RAIL-CONFIG-001",
+    "costPerRakeShortageInr": 120000,
+    "penaltyPerHourDelayInr": 3500,
+    "congestionWindowHours": 24,
+    "softAllowShortage": true,
+    "maxShortagePercentage": 20,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true,
+    "notes": "Use soft shortages with penalty for optimizer; shortage cost approximates emergency road/third-party trucking"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "snapshotTime": "2025-02-01T00:00:00Z",
+  "rakesByPort": {
+    "PARADIP": {
+      "availableRakesByDay": 8,
+      "capacityTonPerRake": 6000,
+      "notes": "normal"
+    },
+    "HALDIA": {
+      "availableRakesByDay": 4,
+      "capacityTonPerRake": 6000,
+      "notes": "reduced due to dredging"
+    },
+    "GANGAVARAM": {
+      "availableRakesByDay": 5,
+      "capacityTonPerRake": 6000
+    },
+    "VIZAG": {
+      "availableRakesByDay": 6,
+      "capacityTonPerRake": 6000
+    },
+    "GOPALPUR": {
+      "availableRakesByDay": 3,
+      "capacityTonPerRake": 6000
+    }
+  }
+}

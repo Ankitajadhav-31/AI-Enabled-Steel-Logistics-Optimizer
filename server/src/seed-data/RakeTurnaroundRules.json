@@ -1,0 +1,38 @@
+[
+  {
+    "portCode": "PARADIP",
+    "rakeType": "BOXN",
+    "minTurnaroundHours": 18,
+    "maxTurnaroundHours": 36,
+    "defaultTurnaroundHours": 24,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true
+  },
+  {
+    "portCode": "HALDIA",
+    "rakeType": "BOXN",
+    "minTurnaroundHours": 24,
+    "maxTurnaroundHours": 48,
+    "defaultTurnaroundHours": 36,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true
+  },
+  {
+    "portCode": "VIZAG",
+    "rakeType": "BOBRN",
+    "minTurnaroundHours": 16,
+    "maxTurnaroundHours": 30,
+    "defaultTurnaroundHours": 20,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true
+  },
+  {
+    "portCode": "GANGAVARAM",
+    "rakeType": "BOXN",
+    "minTurnaroundHours": 14,
+    "maxTurnaroundHours": 28,
+    "defaultTurnaroundHours": 18,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true
+  }
+]

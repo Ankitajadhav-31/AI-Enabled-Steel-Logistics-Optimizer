@@ -1,0 +1,49 @@
+{
+  "reportId": "RPT-20250217-01",
+  "planId": "PLAN-BASE-20250210",
+  "versionId": "PLAN-BASE-20250210-v2",
+  "runId": "RUN-20250211-1010",
+  "createdAt": "2025-02-17T11:00:00Z",
+  "entries": [
+    {
+      "matchId": "MATCH-PLAN-20250210-1",
+      "metrics": {
+        "plannedTons": 32000,
+        "actualTons": 32000,
+        "plannedDemurrageInr": 200000,
+        "actualDemurrageInr": 1500000,
+        "costDeltaInr": 1300000
+      }
+    },
+    {
+      "matchId": "MATCH-PLAN-20250210-2",
+      "metrics": {
+        "plannedTons": 60000,
+        "actualTons": 60000,
+        "plannedDemurrageInr": 300000,
+        "actualDemurrageInr": 1200000,
+        "costDeltaInr": 900000
+      }
+    }
+  ],
+  "kpis": {
+    "totalPlannedTons": 92000,
+    "totalActualTons": 92000,
+    "totalPlannedDemurrageInr": 500000,
+    "totalActualDemurrageInr": 2700000,
+    "costDeltaPercent": 440.0,
+    "onTimeDeliveryPct": 50,
+    "averageDischargeRateVariancePct": 12.5
+  },
+  "topDrivers": [
+    {
+      "driver": "demurrage",
+      "impactInr": 2200000
+    },
+    {
+      "driver": "unloading_rate",
+      "impactInr": 900000
+    }
+  ],
+  "notes": "Auto-generated reconciliation report — verify demurrage invoices and raise disputes where needed"
+}

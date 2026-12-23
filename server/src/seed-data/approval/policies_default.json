@@ -1,0 +1,68 @@
+{
+  "policies": [
+    {
+      "policyId": "POL-COST-DELTA",
+      "name": "Cost Delta Approval Policy",
+      "active": true,
+      "rules": [
+        {
+          "name": "Minor cost increase",
+          "expression": { "lhs": "costDeltaPercent", "op": "<=", "rhs": 5 },
+          "type": "ALLOW",
+          "description": "Cost delta <= 5% requires single Manager approval (automatic in UI).",
+          "requiredApprovals": [{ "role": "MANAGER", "count": 1 }],
+          "escalationRole": null
+        },
+        {
+          "name": "Moderate cost increase",
+          "expression": { "lhs": "costDeltaPercent", "op": ">", "rhs": 5, "and": { "lhs": "costDeltaPercent", "op2": "<=", "rhs2": 15 } },
+          "type": "ESCALATE",
+          "description": "Cost delta between 5% and 15% requires Manager + 1 additional approver (2 approvals).",
+          "requiredApprovals": [{ "role": "MANAGER", "count": 1 }, { "role": "SUPER_ADMIN", "count": 1 }],
+          "escalationRole": "SUPER_ADMIN"
+        },
+        {
+          "name": "High cost increase",
+          "expression": { "lhs": "costDeltaPercent", "op": ">", "rhs": 15 },
+          "type": "REQUIRE_SUPER",
+          "description": "Cost delta > 15% must be escalated to SUPER_ADMIN and cannot be overridden by Manager.",
+          "requiredApprovals": [{ "role": "SUPER_ADMIN", "count": 1 }],
+          "escalationRole": "SUPER_ADMIN"
+        }
+      ],
+      "createdAt": "2025-02-01T06:00:00Z"
+    },
+    {
+      "policyId": "POL-SEQUENCE-HALDIA",
+      "name": "Haldia Sequential Discharge Policy",
+      "active": true,
+      "rules": [
+        {
+          "name": "Haldia second mandatory",
+          "expression": { "lhs": "containsHaldia", "op": "==", "rhs": true, "and": { "lhs": "haldiaOrder", "op2": "!=", "rhs2": 2 } },
+          "type": "VIOLATION",
+          "description": "If Haldia is in vessel calls but is not 2nd call, treat as violation and require PORT_OPS approval or automatic reject unless override by SUPER_ADMIN.",
+          "requiredApprovals": [{ "role": "PORT_OPS", "count": 1 }],
+          "escalationRole": "SUPER_ADMIN"
+        }
+      ],
+      "createdAt": "2025-02-01T06:00:00Z"
+    },
+    {
+      "policyId": "POL-DIVERT-PORTS",
+      "name": "Diversion Port Approval Policy",
+      "active": true,
+      "rules": [
+        {
+          "name": "Divert to unapproved port",
+          "expression": { "lhs": "divertToUnapprovedPort", "op": "==", "rhs": true },
+          "type": "ESCALATE",
+          "description": "Diversion to a port not in approved list requires PORT_OPS + MANAGER approval.",
+          "requiredApprovals": [{ "role": "PORT_OPS", "count": 1 }, { "role": "MANAGER", "count": 1 }],
+          "escalationRole": "SUPER_ADMIN"
+        }
+      ],
+      "createdAt": "2025-02-01T06:00:00Z"
+    }
+  ]
+}

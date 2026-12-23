@@ -1,0 +1,26 @@
+[
+  {
+    "fromPort": "PARADIP",
+    "toPort": "HALDIA",
+    "distanceKm": 460,
+    "baseFreightPerRakeInr": 62000
+  },
+  {
+    "fromPort": "PARADIP",
+    "toPort": "VIZAG",
+    "distanceKm": 360,
+    "baseFreightPerRakeInr": 52000
+  },
+  {
+    "fromPort": "PARADIP",
+    "toPort": "GANGAVARAM",
+    "distanceKm": 420,
+    "baseFreightPerRakeInr": 58000
+  },
+  {
+    "fromPort": "VIZAG",
+    "toPort": "HALDIA",
+    "distanceKm": 540,
+    "baseFreightPerRakeInr": 72000
+  }
+]

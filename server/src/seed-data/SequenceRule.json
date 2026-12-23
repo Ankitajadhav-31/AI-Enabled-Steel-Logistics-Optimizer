@@ -1,0 +1,40 @@
+[
+  {
+    "sequenceId": "SEQ-001",
+    "name": "Haldia Second Rule",
+    "portCode": "HALDIA",
+    "requiredPosition": 2,
+    "criteria": "Haldia must be at position 2 in multi-port sequences",
+    "appliesWhen": {
+      "minPorts": 2,
+      "vesselTypes": [],
+      "lanes": [],
+      "conditions": {}
+    },
+    "overridable": false,
+    "enforcement": "HARD",
+    "penaltyInr": 0,
+    "priority": 200,
+    "effectiveFrom": "2024-01-01",
+    "notes": "If voyage contains HALDIA and >1 discharge port, HALDIA must be at position 2."
+  },
+  {
+    "sequenceId": "SEQ-002",
+    "name": "Preferred Deep Ports First",
+    "portCode": null,
+    "requiredPosition": null,
+    "criteria": "If PANAMAX and CAPE in lane, prefer deep ports first",
+    "appliesWhen": {
+      "minPorts": 2,
+      "vesselTypes": ["CAPE", "PANAMAX"],
+      "lanes": ["AUS-IND"],
+      "conditions": {}
+    },
+    "overridable": true,
+    "enforcement": "SOFT",
+    "penaltyInr": 100000,
+    "priority": 100,
+    "effectiveFrom": "2024-01-01",
+    "notes": "Soft preference enforced by optimizer penalty."
+  }
+]

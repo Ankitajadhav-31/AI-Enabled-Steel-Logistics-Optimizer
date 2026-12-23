@@ -1,0 +1,22 @@
+{
+  "snapshotTime": "2025-02-12T05:00:00Z",
+  "rakesAvailableByPort": {
+    "PARADIP": {
+      "availableRakes": 8,
+      "capacityTonPerRake": 6000
+    },
+    "HALDIA": {
+      "availableRakes": 4,
+      "capacityTonPerRake": 6000
+    },
+    "GANGAVARAM": {
+      "availableRakes": 5,
+      "capacityTonPerRake": 6000
+    },
+    "VIZAG": {
+      "availableRakes": 6,
+      "capacityTonPerRake": 6000
+    }
+  },
+  "notes": "snapshot from rail controller"
+}

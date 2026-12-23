@@ -1,0 +1,30 @@
+{
+  "snapshotTime": "2025-02-01T00:00:00Z",
+  "ports": {
+    "PARADIP": {
+      "dailyBerthSlots": 6,
+      "avgUnloadRateTPerDay": 28000,
+      "freeStorageDays": 7
+    },
+    "HALDIA": {
+      "dailyBerthSlots": 2,
+      "avgUnloadRateTPerDay": 15000,
+      "freeStorageDays": 5
+    },
+    "VIZAG": {
+      "dailyBerthSlots": 4,
+      "avgUnloadRateTPerDay": 24000,
+      "freeStorageDays": 5
+    },
+    "GANGAVARAM": {
+      "dailyBerthSlots": 3,
+      "avgUnloadRateTPerDay": 22000,
+      "freeStorageDays": 3
+    },
+    "GOPALPUR": {
+      "dailyBerthSlots": 2,
+      "avgUnloadRateTPerDay": 18000,
+      "freeStorageDays": 6
+    }
+  }
+}

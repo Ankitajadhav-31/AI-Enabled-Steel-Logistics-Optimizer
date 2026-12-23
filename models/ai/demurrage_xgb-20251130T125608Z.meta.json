@@ -1,0 +1,41 @@
+{
+  "version": "demurrage_xgb-20251130T125608Z",
+  "name_base": "demurrage_xgb",
+  "trained_at": "2025-11-30T12:56:08Z",
+  "model_path": "models\\ai\\demurrage_xgb-20251130T125608Z.model.joblib",
+  "preprocessor_path": "models\\ai\\demurrage_xgb-20251130T125608Z.preprocessor.joblib",
+  "features": [
+    "predictedWaitHours",
+    "parcelTons",
+    "vesselType",
+    "berthOccupancyPct",
+    "portCongestionScore"
+  ],
+  "metrics": {
+    "mae": 5527.53857421875,
+    "rmse": 5671.413830703641,
+    "r2": -24.414269502496037
+  },
+  "feature_importance": [
+    {
+      "feature": "vesselType",
+      "importance": 0.6500672698020935
+    },
+    {
+      "feature": "berthOccupancyPct",
+      "importance": 0.23056896030902863
+    },
+    {
+      "feature": "parcelTons",
+      "importance": 0.08277823776006699
+    },
+    {
+      "feature": "predictedWaitHours",
+      "importance": 0.0365854874253273
+    },
+    {
+      "feature": "portCongestionScore",
+      "importance": 0.0
+    }
+  ]
+}

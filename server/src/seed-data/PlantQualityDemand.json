@@ -1,0 +1,52 @@
+[
+  {
+    "plantId": "PLANT_A",
+    "productType": "COAL",
+    "requiredTons": 60000,
+    "deliveryWindowStart": "2025-02-15T00:00:00Z",
+    "deliveryWindowEnd": "2025-02-28T23:59:59Z",
+    "qualitySpecRef": "SPEC-PLANT-A-COAL",
+    "status": "PENDING",
+    "allocatedTons": 0
+  },
+  {
+    "plantId": "PLANT_B",
+    "productType": "COAL",
+    "requiredTons": 45000,
+    "deliveryWindowStart": "2025-02-16T00:00:00Z",
+    "deliveryWindowEnd": "2025-03-05T23:59:59Z",
+    "qualitySpecRef": "SPEC-PLANT-B-COAL",
+    "status": "PENDING",
+    "allocatedTons": 0
+  },
+  {
+    "plantId": "PLANT_C",
+    "productType": "LIMESTONE",
+    "requiredTons": 20000,
+    "deliveryWindowStart": "2025-02-18T00:00:00Z",
+    "deliveryWindowEnd": "2025-03-02T23:59:59Z",
+    "qualitySpecRef": "SPEC-PLANT-C-LIMESTONE",
+    "status": "PENDING",
+    "allocatedTons": 0
+  },
+  {
+    "plantId": "PLANT_D",
+    "productType": "COAL",
+    "requiredTons": 30000,
+    "deliveryWindowStart": "2025-02-20T00:00:00Z",
+    "deliveryWindowEnd": "2025-03-10T23:59:59Z",
+    "qualitySpecRef": "SPEC-PLANT-D-COAL",
+    "status": "PENDING",
+    "allocatedTons": 0
+  },
+  {
+    "plantId": "PLANT_E",
+    "productType": "LIMESTONE",
+    "requiredTons": 18000,
+    "deliveryWindowStart": "2025-02-22T00:00:00Z",
+    "deliveryWindowEnd": "2025-03-12T23:59:59Z",
+    "qualitySpecRef": "SPEC-PLANT-E-LIMESTONE",
+    "status": "PENDING",
+    "allocatedTons": 0
+  }
+]

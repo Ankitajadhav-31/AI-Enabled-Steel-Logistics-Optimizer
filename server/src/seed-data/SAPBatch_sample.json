@@ -1,0 +1,39 @@
+[
+  {
+    "materialCode": "COAL_PCI6",
+    "batchNumber": "BATCH-AU-20250210-001",
+    "plantCode": "PLANT_A",
+    "storageLocation": "PARADIP_YARD",
+    "batchDate": "2025-02-11T06:00:00Z",
+    "quantityTons": 25000,
+    "uom": "TON",
+    "supplierBatchRef": "SUP-BATCH-778",
+    "sapDocRef": "MATDOC-500112",
+    "qcPass": true
+  },
+  {
+    "materialCode": "LIM_52",
+    "batchNumber": "BATCH-IN-20250208-055",
+    "plantCode": "PLANT_C",
+    "storageLocation": "GANGAVARAM_STOCKYARD",
+    "batchDate": "2025-02-08T05:00:00Z",
+    "quantityTons": 15000,
+    "uom": "TON",
+    "supplierBatchRef": "SUP-BATCH-556",
+    "sapDocRef": "MATDOC-500098",
+    "qcPass": true
+  },
+  {
+    "materialCode": "COAL_PCI5",
+    "batchNumber": "BATCH-AU-20250204-003",
+    "plantCode": "PLANT_B",
+    "storageLocation": "PARADIP_YARD",
+    "batchDate": "2025-02-04T07:00:00Z",
+    "quantityTons": 30000,
+    "uom": "TON",
+    "supplierBatchRef": "SUP-BATCH-910",
+    "sapDocRef": "MATDOC-500063",
+    "qcPass": false,
+    "qcFailReason": "moisture above threshold"
+  }
+]

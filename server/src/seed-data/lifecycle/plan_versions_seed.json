@@ -1,0 +1,86 @@
+[
+  {
+    "versionId": "PLAN-BASE-20250210-v1",
+    "planId": "PLAN-BASE-20250210",
+    "versionNumber": 1,
+    "author": "u_planner_001",
+    "createdAt": "2025-02-10T08:00:00Z",
+    "planSnapshot": {
+      "vesselCalls": [
+        {
+          "vesselId": "MV_PACIFIC_01",
+          "eta": "2025-02-15T18:00:00Z",
+          "calls": [
+            { "portCode": "PARADIP", "dischargeTons": 30000 },
+            { "portCode": "HALDIA", "dischargeTons": 23000 }
+          ]
+        }
+      ],
+      "rakeRequirements": [
+        { "portCode": "PARADIP", "requiredRakes": 6 },
+        { "portCode": "HALDIA", "requiredRakes": 4 }
+      ]
+    },
+    "costBreakdown": null,
+    "runRefs": [],
+    "notes": "Initial baseline draft",
+    "statusLabel": "DRAFT"
+  },
+  {
+    "versionId": "PLAN-BASE-20250210-v2",
+    "planId": "PLAN-BASE-20250210",
+    "versionNumber": 2,
+    "author": "u_planner_002",
+    "createdAt": "2025-02-11T10:30:00Z",
+    "planSnapshot": {
+      "vesselCalls": [
+        {
+          "vesselId": "MV_PACIFIC_01",
+          "eta": "2025-02-16T06:00:00Z",
+          "calls": [
+            { "portCode": "PARADIP", "dischargeTons": 32000 },
+            { "portCode": "HALDIA", "dischargeTons": 21000 }
+          ]
+        }
+      ],
+      "rakeRequirements": [
+        { "portCode": "PARADIP", "requiredRakes": 7 },
+        { "portCode": "HALDIA", "requiredRakes": 3 }
+      ]
+    },
+    "costBreakdown": {
+      "totalCostInr": 56920000,
+      "components": {
+        "oceanFreightInr": 30300000,
+        "portHandlingInr": 7400000,
+        "railwayFreightInr": 12200000,
+        "demurrageInr": 5400000,
+        "storageInr": 1300000
+      }
+    },
+    "runRefs": ["RUN-20250211-1010"],
+    "notes": "Simulator results attached",
+    "statusLabel": "SUBMITTED"
+  },
+  {
+    "versionId": "PLAN-SPECIAL-20250301-v1",
+    "planId": "PLAN-SPECIAL-20250301",
+    "versionNumber": 1,
+    "author": "u_planner_002",
+    "createdAt": "2025-02-28T16:12:00Z",
+    "planSnapshot": {
+      "vesselCalls": [
+        {
+          "vesselId": "MV_EASTERN_HORN",
+          "eta": "2025-03-01T04:00:00Z",
+          "calls": [{ "portCode": "GANGAVARAM", "dischargeTons": 40000 }]
+        }
+      ],
+      "rakeRequirements": [{ "portCode": "GANGAVARAM", "requiredRakes": 5 }]
+    },
+    "costBreakdown": null,
+    "runRefs": [],
+    "notes": "Emergency divert plan - initial draft",
+    "statusLabel": "DRAFT"
+  }
+]

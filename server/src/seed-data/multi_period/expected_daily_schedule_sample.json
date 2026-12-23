@@ -1,0 +1,35 @@
+{
+  "scheduleId": "SCHED-20250215",
+  "planId": "MP-202502",
+  "planVersionId": "MP-202502-v1",
+  "date": "2025-02-15",
+  "generatedBy": "system",
+  "dayAssignments": [
+    {
+      "assignmentId": "A-20250215-01",
+      "vesselId": "MV_PACIFIC_01",
+      "voyageNo": "VP2541",
+      "portCode": "PARADIP",
+      "eta": "2025-02-15T18:00:00Z",
+      "berthWindowStart": "2025-02-15T20:00:00Z",
+      "berthWindowEnd": "2025-02-16T10:00:00Z",
+      "plannedTons": 32000,
+      "plannedRakes": 7,
+      "assignedRakes": 7,
+      "status": "SCHEDULED"
+    },
+    {
+      "assignmentId": "A-20250215-02",
+      "vesselId": "MV_OCEAN_STAR",
+      "voyageNo": "OS-874",
+      "portCode": "VIZAG",
+      "eta": "2025-02-16T04:00:00Z",
+      "berthWindowStart": "2025-02-16T06:00:00Z",
+      "berthWindowEnd": "2025-02-17T06:00:00Z",
+      "plannedTons": 0,
+      "plannedRakes": 0,
+      "assignedRakes": 0,
+      "status": "PENDING"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "exceptionId": "EX-20250215-01",
+    "scheduleId": "SCHED-20250215",
+    "date": "2025-02-15",
+    "assignmentId": "A-20250215-01",
+    "type": "DELAY",
+    "reportedBy": "u_ops_001",
+    "reportedAt": "2025-02-15T23:10:00Z",
+    "payload": {
+      "newEta": "2025-02-16T06:00:00Z",
+      "reason": "Weather delay",
+      "impactEstimateHours": 12
+    },
+    "resolvedAt": null,
+    "resolutionNotes": null
+  },
+  {
+    "exceptionId": "EX-20250216-02",
+    "scheduleId": "SCHED-20250216",
+    "date": "2025-02-16",
+    "assignmentId": "A-20250216-03",
+    "type": "RAKE_SHORTAGE",
+    "reportedBy": "auto_system",
+    "reportedAt": "2025-02-16T05:00:00Z",
+    "payload": {
+      "requiredRakes": 5,
+      "availableRakes": 3,
+      "suggestedAction": "DIVERT_OR_REASSIGN"
+    },
+    "resolvedAt": null,
+    "resolutionNotes": null
+  }
+]

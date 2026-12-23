@@ -1,0 +1,52 @@
+[
+  {
+    "rakeId": "RAKE-BOXN-001",
+    "rakeType": "BOXN",
+    "capacityTons": 2700,
+    "tareWeightTons": 60,
+    "owner": "IR",
+    "availableFrom": "2025-02-15T00:00:00Z",
+    "homeDepot": "PARADIP_RAIL_DEPOT",
+    "currentLocation": "PARADIP",
+    "maxLoadTons": 2700,
+    "status": "ACTIVE",
+    "notes": "BOXN standard rake for coal evacuation (typical 27 wagons)"
+  },
+  {
+    "rakeId": "RAKE-BOXN-002",
+    "rakeType": "BOXN",
+    "capacityTons": 2700,
+    "tareWeightTons": 60,
+    "owner": "IR",
+    "availableFrom": "2025-02-16T04:00:00Z",
+    "homeDepot": "HALDIA_RAIL_DEPOT",
+    "currentLocation": "HALDIA",
+    "maxLoadTons": 2700,
+    "status": "ACTIVE"
+  },
+  {
+    "rakeId": "RAKE-BOBRN-001",
+    "rakeType": "BOBRN",
+    "capacityTons": 3200,
+    "tareWeightTons": 68,
+    "owner": "PRIVATE",
+    "availableFrom": "2025-02-15T12:00:00Z",
+    "homeDepot": "VIZAG_RAIL_DEPOT",
+    "currentLocation": "VIZAG",
+    "maxLoadTons": 3200,
+    "status": "ACTIVE",
+    "notes": "BOBRN commonly used for heavy loads"
+  },
+  {
+    "rakeId": "RAKE-BOXN-003",
+    "rakeType": "BOXN",
+    "capacityTons": 2700,
+    "tareWeightTons": 60,
+    "owner": "PRIVATE",
+    "availableFrom": "2025-02-17T00:00:00Z",
+    "homeDepot": "GANGAVARAM_RAIL_DEPOT",
+    "currentLocation": "GANGAVARAM",
+    "maxLoadTons": 2700,
+    "status": "ACTIVE"
+  }
+]

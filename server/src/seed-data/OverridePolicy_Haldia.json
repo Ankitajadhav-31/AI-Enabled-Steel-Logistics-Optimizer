@@ -1,0 +1,14 @@
+[
+  {
+    "policyId": "OVR-HAL-SEQ-001",
+    "name": "Haldia Sequencing Override Policy",
+    "description": "Policy controlling who can approve exceptions to the Haldia-second and lightering rules.",
+    "appliesToRuleIds": ["SEQ-HAL-SECOND-001", "LGT-HAL-001"],
+    "requestRoles": ["CENTRAL_PLANNER"],
+    "approveRoles": ["LOGISTICS_APPROVER", "CORPORATE_LOGISTICS_CONTROLLER"],
+    "maxAutoApproveValueInr": 0,
+    "escalationHours": 4,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "notes": "No auto-approval allowed. All overrides need explicit management approval due to safety & tidal risk."
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "eventId": "WEA-0001",
+    "portCode": "PARADIP",
+    "startTime": "2025-02-15T20:00:00Z",
+    "endTime": "2025-02-16T02:00:00Z",
+    "eventType": "HIGH_WIND",
+    "maxWindKts": 36,
+    "waveHeightM": 2.8,
+    "visibilityKm": 2,
+    "severity": "MEDIUM"
+  },
+  {
+    "eventId": "WEA-0002",
+    "portCode": "HALDIA",
+    "startTime": "2025-02-18T08:00:00Z",
+    "endTime": "2025-02-18T15:00:00Z",
+    "eventType": "TIDE_WINDOW_CLOSED",
+    "severity": "HIGH",
+    "notes": "High spring tide shortened safe window"
+  },
+  {
+    "eventId": "WEA-0003",
+    "portCode": "VIZAG",
+    "startTime": "2025-02-14T12:00:00Z",
+    "endTime": "2025-02-14T18:00:00Z",
+    "eventType": "HEAVY_RAIN",
+    "maxWindKts": 22,
+    "waveHeightM": 1.4,
+    "visibilityKm": 1,
+    "severity": "MEDIUM"
+  },
+  {
+    "eventId": "WEA-0004",
+    "portCode": "PARADIP",
+    "startTime": "2025-02-20T10:00:00Z",
+    "endTime": "2025-02-20T22:00:00Z",
+    "eventType": "HIGH_WIND",
+    "maxWindKts": 42,
+    "waveHeightM": 3.2,
+    "visibilityKm": 3,
+    "severity": "HIGH"
+  },
+  {
+    "eventId": "WEA-0005",
+    "portCode": "GANGAVARAM",
+    "startTime": "2025-02-10T06:00:00Z",
+    "endTime": "2025-02-10T12:00:00Z",
+    "eventType": "FOG",
+    "maxWindKts": 8,
+    "waveHeightM": 0.5,
+    "visibilityKm": 0.5,
+    "severity": "LOW"
+  },
+  {
+    "eventId": "WEA-0006",
+    "portCode": "HALDIA",
+    "startTime": "2025-02-22T04:00:00Z",
+    "endTime": "2025-02-22T16:00:00Z",
+    "eventType": "TIDE_WINDOW_CLOSED",
+    "severity": "HIGH",
+    "notes": "Spring tide restrictions"
+  },
+  {
+    "eventId": "WEA-0007",
+    "portCode": "PARADIP",
+    "startTime": "2025-01-30T14:00:00Z",
+    "endTime": "2025-01-31T06:00:00Z",
+    "eventType": "CYCLONE_WARNING",
+    "maxWindKts": 55,
+    "waveHeightM": 4.5,
+    "visibilityKm": 1,
+    "severity": "CRITICAL"
+  }
+]

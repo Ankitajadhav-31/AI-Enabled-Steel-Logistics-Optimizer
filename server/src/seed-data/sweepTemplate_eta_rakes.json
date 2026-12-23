@@ -1,0 +1,20 @@
+{
+  "templateId": "SWEEP-ETA-RAKES-001",
+  "name": "ETA Shift +/-12h and Rake +/-1",
+  "description": "Explore ETA shifts of -12, 0, +12 hours and rake availability delta of -1, 0, +1 at each port",
+  "basePlanId": "PLAN-BASE-20250210",
+  "paramSweeps": [
+    {
+      "paramName": "ETA_shift_hours",
+      "type": "list",
+      "values": [-12, 0, 12]
+    },
+    {
+      "paramName": "rake_delta",
+      "type": "list",
+      "values": [-1, 0, 1]
+    }
+  ],
+  "maxScenarios": 9,
+  "createdAt": "2025-02-11T06:00:00Z"
+}

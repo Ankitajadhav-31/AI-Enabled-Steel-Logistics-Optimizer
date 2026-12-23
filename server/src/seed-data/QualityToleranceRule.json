@@ -1,0 +1,38 @@
+[
+  {
+    "name": "ASH_SOFT_TOLERANCE",
+    "productType": "COAL",
+    "property": "ash_pct",
+    "tolerancePlus": 0.5,
+    "toleranceMinus": 0,
+    "enforcement": "SOFT",
+    "penaltyInr": 1200,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true,
+    "notes": "Small ash overshoots allowed at cost per ton per delivery"
+  },
+  {
+    "name": "CV_SOFT_TOLERANCE",
+    "productType": "COAL",
+    "property": "cv_kcal_kg",
+    "tolerancePlus": 0,
+    "toleranceMinus": 50,
+    "enforcement": "SOFT",
+    "penaltyInr": 1500,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true,
+    "notes": "If CV below target by up to 50 kcal/kg, apply penalty"
+  },
+  {
+    "name": "LIMESTONE_PURITY_HARD",
+    "productType": "LIMESTONE",
+    "property": "purity_pct",
+    "tolerancePlus": 0,
+    "toleranceMinus": 0,
+    "enforcement": "HARD",
+    "penaltyInr": 0,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true,
+    "notes": "Limestone purity is a hard constraint for some plants"
+  }
+]

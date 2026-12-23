@@ -1,0 +1,57 @@
+[
+  {
+    "eventId": "PL-EVT-20250210-1",
+    "planId": "PLAN-BASE-20250210",
+    "versionId": "PLAN-BASE-20250210-v1",
+    "fromState": "NONE",
+    "toState": "DRAFT",
+    "triggeredBy": "u_planner_001",
+    "timestamp": "2025-02-10T08:00:00Z",
+    "reason": "Created initial plan",
+    "metadata": {}
+  },
+  {
+    "eventId": "PL-EVT-20250211-1",
+    "planId": "PLAN-BASE-20250210",
+    "versionId": "PLAN-BASE-20250210-v2",
+    "fromState": "DRAFT",
+    "toState": "SIMULATED",
+    "triggeredBy": "u_planner_002",
+    "timestamp": "2025-02-11T10:11:12Z",
+    "reason": "Simulation completed (sensitivity run referenced RUN-20250211-1010)",
+    "metadata": { "runRef": "RUN-20250211-1010" }
+  },
+  {
+    "eventId": "PL-EVT-20250211-2",
+    "planId": "PLAN-BASE-20250210",
+    "versionId": "PLAN-BASE-20250210-v2",
+    "fromState": "SIMULATED",
+    "toState": "SUBMITTED",
+    "triggeredBy": "u_planner_002",
+    "timestamp": "2025-02-11T10:30:00Z",
+    "reason": "Submitted for manager approval",
+    "metadata": { "approvalRequestId": "AR-20250211-001" }
+  },
+  {
+    "eventId": "PL-EVT-20250212-1",
+    "planId": "PLAN-BASE-20250210",
+    "versionId": "PLAN-BASE-20250210-v2",
+    "fromState": "SUBMITTED",
+    "toState": "APPROVED",
+    "triggeredBy": "u_manager_ops",
+    "timestamp": "2025-02-12T06:55:00Z",
+    "reason": "Approved by Manager",
+    "metadata": { "approvalRequestId": "AR-20250211-001" }
+  },
+  {
+    "eventId": "PL-EVT-20250212-2",
+    "planId": "PLAN-BASE-20250210",
+    "versionId": "PLAN-BASE-20250210-v2",
+    "fromState": "APPROVED",
+    "toState": "ACTIVE",
+    "triggeredBy": "u_manager_ops",
+    "timestamp": "2025-02-12T07:00:00Z",
+    "reason": "Activated for execution",
+    "metadata": {}
+  }
+]

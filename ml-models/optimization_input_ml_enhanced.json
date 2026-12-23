@@ -1,0 +1,68 @@
+{
+  "vessels": {
+    "VSL-001": {
+      "name": "VSL4830",
+      "cargoQuantity": 57352.0,
+      "cargoType": "Thermal Coal",
+      "allowedPorts": [
+        "INPBD",
+        "INHAL"
+      ],
+      "maxPorts": 2
+    }
+  },
+  "ports": {
+    "INPBD": {
+      "name": "Paradip",
+      "code": "INPBD",
+      "capacity": {
+        "coal": 100000,
+        "limestone": 50000
+      },
+      "charges": {
+        "portCharges": 850,
+        "demurrageRate": 25000
+      },
+      "dischargingRate": {
+        "coal": 5000
+      },
+      "currentStatus": {
+        "avgWaitTime": 24,
+        "congestion": 82.1
+      }
+    },
+    "INHAL": {
+      "name": "Haldia",
+      "code": "INHAL",
+      "capacity": {
+        "coal": 80000,
+        "limestone": 40000
+      },
+      "charges": {
+        "portCharges": 900,
+        "demurrageRate": 28000
+      },
+      "dischargingRate": {
+        "coal": 4500
+      },
+      "currentStatus": {
+        "avgWaitTime": 18.0,
+        "congestion": 65
+      }
+    }
+  },
+  "plants": {
+    "JSR": {
+      "name": "Jamshedpur",
+      "code": "JSR",
+      "demand": 70000,
+      "minStock": 50000,
+      "maxStock": 120000,
+      "distanceFromPorts": {
+        "INPBD": 320,
+        "INHAL": 580
+      }
+    }
+  },
+  "rakeCapacity": {
+    

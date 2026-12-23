@@ -1,0 +1,101 @@
+[
+  {
+    "logDate": "2025-02-14",
+    "portCode": "PARADIP",
+    "berthCount": 8,
+    "occupiedBerths": 6,
+    "avgDischargeRateTpd": 12000,
+    "craneAvailabilityPct": 0.9,
+    "turnaroundHoursAvg": 26
+  },
+  {
+    "logDate": "2025-02-15",
+    "portCode": "PARADIP",
+    "berthCount": 8,
+    "occupiedBerths": 7,
+    "avgDischargeRateTpd": 11000,
+    "craneAvailabilityPct": 0.85,
+    "turnaroundHoursAvg": 28
+  },
+  {
+    "logDate": "2025-02-16",
+    "portCode": "PARADIP",
+    "berthCount": 8,
+    "occupiedBerths": 6,
+    "avgDischargeRateTpd": 11500,
+    "craneAvailabilityPct": 0.88,
+    "turnaroundHoursAvg": 27
+  },
+  {
+    "logDate": "2025-02-16",
+    "portCode": "VIZAG",
+    "berthCount": 6,
+    "occupiedBerths": 4,
+    "avgDischargeRateTpd": 12500,
+    "craneAvailabilityPct": 0.95,
+    "turnaroundHoursAvg": 20
+  },
+  {
+    "logDate": "2025-02-18",
+    "portCode": "HALDIA",
+    "berthCount": 5,
+    "occupiedBerths": 5,
+    "avgDischargeRateTpd": 9000,
+    "craneAvailabilityPct": 0.75,
+    "turnaroundHoursAvg": 36
+  },
+  {
+    "logDate": "2025-02-10",
+    "portCode": "GANGAVARAM",
+    "berthCount": 4,
+    "occupiedBerths": 2,
+    "avgDischargeRateTpd": 13000,
+    "craneAvailabilityPct": 0.92,
+    "turnaroundHoursAvg": 22
+  },
+  {
+    "logDate": "2025-02-20",
+    "portCode": "PARADIP",
+    "berthCount": 8,
+    "occupiedBerths": 7,
+    "avgDischargeRateTpd": 10500,
+    "craneAvailabilityPct": 0.80,
+    "turnaroundHoursAvg": 30
+  },
+  {
+    "logDate": "2025-02-22",
+    "portCode": "HALDIA",
+    "berthCount": 5,
+    "occupiedBerths": 5,
+    "avgDischargeRateTpd": 8500,
+    "craneAvailabilityPct": 0.70,
+    "turnaroundHoursAvg": 38
+  },
+  {
+    "logDate": "2025-01-30",
+    "portCode": "PARADIP",
+    "berthCount": 8,
+    "occupiedBerths": 7,
+    "avgDischargeRateTpd": 10000,
+    "craneAvailabilityPct": 0.78,
+    "turnaroundHoursAvg": 32
+  },
+  {
+    "logDate": "2025-02-25",
+    "portCode": "VIZAG",
+    "berthCount": 6,
+    "occupiedBerths": 4,
+    "avgDischargeRateTpd": 12800,
+    "craneAvailabilityPct": 0.93,
+    "turnaroundHoursAvg": 21
+  },
+  {
+    "logDate": "2025-02-28",
+    "portCode": "PARADIP",
+    "berthCount": 8,
+    "occupiedBerths": 6,
+    "avgDischargeRateTpd": 11800,
+    "craneAvailabilityPct": 0.87,
+    "turnaroundHoursAvg": 26
+  }
+]

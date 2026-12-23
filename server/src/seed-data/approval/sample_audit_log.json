@@ -1,0 +1,24 @@
+{
+  "audits": [
+    {
+      "auditId": "AUD-20250211-1001",
+      "requestId": "AR-20250211-001",
+      "action": "SUBMIT",
+      "user": "u_planner_002",
+      "role": "PLANNER",
+      "comment": "Submitting v2 for manager approval after rake update.",
+      "deltaSnapshot": null,
+      "timestamp": "2025-02-11T10:35:00Z"
+    },
+    {
+      "auditId": "AUD-20250212-1002",
+      "requestId": "AR-20250212-001",
+      "action": "SUBMIT",
+      "user": "u_planner_001",
+      "role": "PLANNER",
+      "comment": "Emergency divert due to Haldia closure; requesting PortOps + Manager approvals.",
+      "deltaSnapshot": { "divertTo": "GANGAVARAM", "extraSteamingNm": 120 },
+      "timestamp": "2025-02-12T07:21:00Z"
+    }
+  ]
+}

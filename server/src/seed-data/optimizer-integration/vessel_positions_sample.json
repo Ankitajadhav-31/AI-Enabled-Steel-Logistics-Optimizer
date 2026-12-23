@@ -1,0 +1,35 @@
+[
+  {
+    "vesselId": "MV_PACIFIC_01",
+    "imo": 1234567,
+    "mmsi": 111222333,
+    "lat": 20.3,
+    "lon": 86.4,
+    "sog": 8.2,
+    "cog": 210,
+    "lastSeen": "2025-02-12T04:55:00Z",
+    "currentPortETA": "2025-02-15T18:00:00Z"
+  },
+  {
+    "vesselId": "MV_OCEAN_STAR",
+    "imo": 2233445,
+    "mmsi": 111222334,
+    "lat": 18.7,
+    "lon": 83.3,
+    "sog": 9.1,
+    "cog": 190,
+    "lastSeen": "2025-02-12T04:50:00Z",
+    "currentPortETA": "2025-02-16T04:00:00Z"
+  },
+  {
+    "vesselId": "MV_EASTERN_HORN",
+    "imo": 9988776,
+    "mmsi": 111222335,
+    "lat": 19.4,
+    "lon": 84.9,
+    "sog": 7.3,
+    "cog": 170,
+    "lastSeen": "2025-02-12T05:05:00Z",
+    "currentPortETA": "2025-02-17T02:00:00Z"
+  }
+]

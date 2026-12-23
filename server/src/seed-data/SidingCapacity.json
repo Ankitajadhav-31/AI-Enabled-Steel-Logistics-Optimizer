@@ -1,0 +1,36 @@
+[
+  {
+    "portCode": "PARADIP",
+    "sidingId": "PAR-SID-01",
+    "maxRakesSimultaneous": 8,
+    "currentOccupancy": 0,
+    "notes": "Large siding with multiple loops; can hold up to 8 rakes",
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true
+  },
+  {
+    "portCode": "HALDIA",
+    "sidingId": "HAL-SID-01",
+    "maxRakesSimultaneous": 4,
+    "currentOccupancy": 0,
+    "notes": "Limited siding capacity; careful scheduling required",
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true
+  },
+  {
+    "portCode": "VIZAG",
+    "sidingId": "VZG-SID-01",
+    "maxRakesSimultaneous": 6,
+    "currentOccupancy": 0,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true
+  },
+  {
+    "portCode": "GANGAVARAM",
+    "sidingId": "GAN-SID-01",
+    "maxRakesSimultaneous": 5,
+    "currentOccupancy": 0,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "ruleId": "LGT-HAL-001",
+    "name": "Deep-Water Lightering Before Haldia",
+    "description": "Capesize and Panamax coal vessels must discharge part cargo at a deep-water port before entering Haldia.",
+    "shallowPortCode": "HALDIA",
+    "requiredPrePorts": ["PARADIP", "GANGAVARAM", "VIZAG"],
+    "minPreDischargeFraction": 0.20,
+    "vesselTypes": ["CAPE", "PANAMAX"],
+    "appliesToLanes": ["AUS-IND", "IDN-IND"],
+    "enforcement": "HARD",
+    "overridable": true,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "notes": "At least 20% of arrival cargo must be discharged at an approved deep port (Paradip/Gangavaram/Vizag) before proceeding to Haldia."
+  }
+]

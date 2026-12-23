@@ -1,0 +1,50 @@
+[
+  {
+    "fromPort": "PARADIP",
+    "toPlant": "RANCHI_STEEL_PLANT",
+    "distanceKm": 520,
+    "transitDaysAvg": 2.0,
+    "rakeTurnaroundDays": 1.5,
+    "freightPerTonInr": 1250
+  },
+  {
+    "fromPort": "VIZAG",
+    "toPlant": "JAMSHEDPUR_PLANT",
+    "distanceKm": 420,
+    "transitDaysAvg": 1.5,
+    "rakeTurnaroundDays": 1.2,
+    "freightPerTonInr": 1150
+  },
+  {
+    "fromPort": "HALDIA",
+    "toPlant": "DURGAPUR_PLANT",
+    "distanceKm": 120,
+    "transitDaysAvg": 0.5,
+    "rakeTurnaroundDays": 1.0,
+    "freightPerTonInr": 450
+  },
+  {
+    "fromPort": "GOPALPUR",
+    "toPlant": "RANCHI_STEEL_PLANT",
+    "distanceKm": 600,
+    "transitDaysAvg": 2.5,
+    "rakeTurnaroundDays": 1.7,
+    "freightPerTonInr": 1380
+  },
+  {
+    "fromPort": "GANGAVARAM",
+    "toPlant": "JAMSHEDPUR_PLANT",
+    "distanceKm": 480,
+    "transitDaysAvg": 1.8,
+    "rakeTurnaroundDays": 1.3,
+    "freightPerTonInr": 1200
+  },
+  {
+    "fromPort": "GANGAVARAM",
+    "toPlant": "DURGAPUR_PLANT",
+    "distanceKm": 650,
+    "transitDaysAvg": 2.2,
+    "rakeTurnaroundDays": 1.5,
+    "freightPerTonInr": 1450
+  }
+]

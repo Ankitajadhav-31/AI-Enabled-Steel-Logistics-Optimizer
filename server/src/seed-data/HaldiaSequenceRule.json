@@ -1,0 +1,19 @@
+[
+  {
+    "sequenceId": "SEQ-HAL-SECOND-001",
+    "name": "Haldia Must Be Second Discharge Port",
+    "description": "For multi-port discharge voyages that include Haldia, Haldia must always be the second discharge port.",
+    "portCode": "HALDIA",
+    "requiredPosition": 2,
+    "appliesWhen": {
+      "minPorts": 2,
+      "vesselTypes": ["CAPE", "PANAMAX"],
+      "lanes": ["AUS-IND", "IDN-IND"]
+    },
+    "enforcement": "HARD",
+    "overridable": true,
+    "penaltyInr": 0,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "notes": "Reflects tidal/shallow-draft constraints at Haldia; deep-draft coal vessels must lighter elsewhere first."
+  }
+]

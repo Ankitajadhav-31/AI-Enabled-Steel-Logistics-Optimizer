@@ -1,0 +1,16 @@
+[
+  {
+    "hubCode": "GANGAVARAM",
+    "capacityLighteringTonsPerDay": 12000,
+    "maxLighterDraftM": 12.5,
+    "transhipCostPerTonInr": 110,
+    "railConnectivityScore": 0.9
+  },
+  {
+    "hubCode": "GOPALPUR",
+    "capacityLighteringTonsPerDay": 8000,
+    "maxLighterDraftM": 11.0,
+    "transhipCostPerTonInr": 95,
+    "railConnectivityScore": 0.7
+  }
+]

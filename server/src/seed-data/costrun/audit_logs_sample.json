@@ -1,0 +1,57 @@
+[
+  {
+    "auditId": "AUD-20250211-0001",
+    "actorUserId": "u_planner_002",
+    "actorRole": "PLANNER",
+    "actionType": "CREATE_RUN",
+    "targetType": "CostRun",
+    "targetId": "RUN-20250211-1010",
+    "timestamp": "2025-02-11T10:10:12Z",
+    "details": {
+      "note": "Sensitivity sweep started",
+      "paramSweeps": ["ETA_shift_hours", "rake_delta"]
+    },
+    "ip": "10.8.2.45"
+  },
+  {
+    "auditId": "AUD-20250212-0002",
+    "actorUserId": "u_planner_001",
+    "actorRole": "PLANNER",
+    "actionType": "APPLY_CONTINGENCY",
+    "targetType": "PlanVersion",
+    "targetId": "PLAN-BASE-20250210-v2",
+    "timestamp": "2025-02-12T07:15:03Z",
+    "details": {
+      "candidate": "DIVERT_TO_GANGAVARAM",
+      "approvedBy": "u_manager_ops"
+    },
+    "ip": "10.8.3.12"
+  },
+  {
+    "auditId": "AUD-20250220-0003",
+    "actorUserId": "u_auditor",
+    "actorRole": "AUDITOR",
+    "actionType": "RECONCILE_RUN",
+    "targetType": "PlannedActualRecord",
+    "targetId": "PAR-20250220-0001",
+    "timestamp": "2025-02-20T09:00:15Z",
+    "details": {
+      "summary": "Reconciled plan v2 with actuals; small demurrage variance"
+    },
+    "ip": "10.9.1.7"
+  },
+  {
+    "auditId": "AUD-20250210-0004",
+    "actorUserId": "u_admin",
+    "actorRole": "ADMIN",
+    "actionType": "EXPORT_PDF",
+    "targetType": "CostRun",
+    "targetId": "RUN-20250210-0001",
+    "timestamp": "2025-02-10T14:30:00Z",
+    "details": {
+      "format": "PDF",
+      "fileName": "costrun_baseline.pdf"
+    },
+    "ip": "10.8.1.10"
+  }
+]

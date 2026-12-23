@@ -1,0 +1,107 @@
+[
+  {
+    "scenarioId": "SCN-001",
+    "setId": "SWEEP-ETA-RAKES-001",
+    "name": "ETA -12h, Rake -1",
+    "params": {
+      "ETA_shift_hours": -12,
+      "rake_delta": -1,
+      "demurrageMultiplier": 1.0,
+      "bunkerUsdShift": 0,
+      "portHandlingMultiplier": 1.0
+    },
+    "status": "COMPLETE",
+    "runTimeMs": 4200,
+    "deltaVsBase": 2200000,
+    "costBreakdown": {
+      "totalCostInr": 156400000,
+      "components": {
+        "oceanFreightInr": 82100000,
+        "portHandlingInr": 18900000,
+        "railwayFreightInr": 32500000,
+        "demurrageInr": 14000000,
+        "storageInr": 3400000,
+        "otherInr": 500000
+      }
+    },
+    "waterfall": [
+      { "step": "Base total", "base": 154200000, "scenario": null, "delta": 0 },
+      { "step": "Ocean freight change", "base": 82000000, "scenario": 82100000, "delta": 100000, "explanation": "Slight increase due to timing" },
+      { "step": "Port handling change", "base": 18500000, "scenario": 18900000, "delta": 400000, "explanation": "Higher port charges" },
+      { "step": "Railway freight change", "base": 32000000, "scenario": 32500000, "delta": 500000, "explanation": "Rake shortage increases rail costs" },
+      { "step": "Demurrage change", "base": 12000000, "scenario": 14000000, "delta": 2000000, "explanation": "Increased due to rake shortage" },
+      { "step": "Storage change", "base": 3150000, "scenario": 3400000, "delta": 250000, "explanation": "Longer storage due to delays" }
+    ],
+    "createdAt": "2025-02-11T07:15:00Z"
+  },
+  {
+    "scenarioId": "SCN-002",
+    "setId": "SWEEP-ETA-RAKES-001",
+    "name": "ETA +12h, Rake +1",
+    "params": {
+      "ETA_shift_hours": 12,
+      "rake_delta": 1,
+      "demurrageMultiplier": 1.0,
+      "bunkerUsdShift": 0,
+      "portHandlingMultiplier": 1.0
+    },
+    "status": "COMPLETE",
+    "runTimeMs": 3800,
+    "deltaVsBase": -2700000,
+    "costBreakdown": {
+      "totalCostInr": 151500000,
+      "components": {
+        "oceanFreightInr": 81850000,
+        "portHandlingInr": 18200000,
+        "railwayFreightInr": 31800000,
+        "demurrageInr": 9000000,
+        "storageInr": 2800000,
+        "otherInr": 500000
+      }
+    },
+    "waterfall": [
+      { "step": "Base total", "base": 154200000, "scenario": null, "delta": 0 },
+      { "step": "Ocean freight change", "base": 82000000, "scenario": 81850000, "delta": -150000, "explanation": "Better scheduling reduces freight" },
+      { "step": "Port handling change", "base": 18500000, "scenario": 18200000, "delta": -300000, "explanation": "Optimized port operations" },
+      { "step": "Railway freight change", "base": 32000000, "scenario": 31800000, "delta": -200000, "explanation": "Extra rake improves efficiency" },
+      { "step": "Demurrage change", "base": 12000000, "scenario": 9000000, "delta": -3000000, "explanation": "Reduced by better scheduling" },
+      { "step": "Storage change", "base": 3150000, "scenario": 2800000, "delta": -350000, "explanation": "Faster turnaround" }
+    ],
+    "createdAt": "2025-02-11T07:20:00Z"
+  },
+  {
+    "scenarioId": "SCN-003",
+    "setId": "SWEEP-ETA-RAKES-001",
+    "name": "ETA 0h, Rake 0 (Baseline)",
+    "params": {
+      "ETA_shift_hours": 0,
+      "rake_delta": 0,
+      "demurrageMultiplier": 1.0,
+      "bunkerUsdShift": 0,
+      "portHandlingMultiplier": 1.0
+    },
+    "status": "COMPLETE",
+    "runTimeMs": 3200,
+    "deltaVsBase": 0,
+    "costBreakdown": {
+      "totalCostInr": 154200000,
+      "components": {
+        "oceanFreightInr": 82000000,
+        "portHandlingInr": 18500000,
+        "railwayFreightInr": 32000000,
+        "demurrageInr": 12000000,
+        "storageInr": 3150000,
+        "otherInr": 500000
+      }
+    },
+    "waterfall": [
+      { "step": "Base total", "base": 154200000, "scenario": null, "delta": 0 },
+      { "step": "Ocean freight change", "base": 82000000, "scenario": 82000000, "delta": 0 },
+      { "step": "Port handling change", "base": 18500000, "scenario": 18500000, "delta": 0 },
+      { "step": "Railway freight change", "base": 32000000, "scenario": 32000000, "delta": 0 },
+      { "step": "Demurrage change", "base": 12000000, "scenario": 12000000, "delta": 0 },
+      { "step": "Storage change", "base": 3150000, "scenario": 3150000, "delta": 0 }
+    ],
+    "createdAt": "2025-02-11T07:25:00Z"
+  }
+]

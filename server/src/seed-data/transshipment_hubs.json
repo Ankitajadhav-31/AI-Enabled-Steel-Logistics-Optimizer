@@ -1,0 +1,26 @@
+[
+  {
+    "hubCode": "GANGAVARAM",
+    "capacityLighteringTonsPerDay": 12000,
+    "maxLighterDraftM": 12.5,
+    "transhipCostPerTonInr": 110,
+    "railConnectivityScore": 0.9,
+    "notes": "Can accept tranship for partial parcels and forward by rakes"
+  },
+  {
+    "hubCode": "GOPALPUR",
+    "capacityLighteringTonsPerDay": 8000,
+    "maxLighterDraftM": 11.0,
+    "transhipCostPerTonInr": 95,
+    "railConnectivityScore": 0.7,
+    "notes": "Good alternative for small to medium parcels"
+  },
+  {
+    "hubCode": "VISAKHAPATNAM_LZ",
+    "capacityLighteringTonsPerDay": 10000,
+    "maxLighterDraftM": 12.0,
+    "transhipCostPerTonInr": 105,
+    "railConnectivityScore": 0.85,
+    "notes": "Dedicated tranship facilities managed by operator"
+  }
+]

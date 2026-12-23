@@ -1,0 +1,14 @@
+{
+  "name": "steel-logistics-tests",
+  "version": "1.0.0",
+  "description": "Test scripts for Steel Logistics system",
+  "scripts": {
+    "test:quality": "node test-quality-api.js",
+    "test:rake": "node test-rake-api.js",
+    "test:optimization": "node test-optimization.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "form-data": "^4.0.0"
+  }
+}

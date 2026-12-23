@@ -1,0 +1,25 @@
+{
+  "bunkerUsdPerTon": 420,
+  "steamingConsumptionTonPerDayPerCapesize": 60,
+  "steamingCostUsdPerDayMultiplier": 1.0,
+  "exchangeRateUsdToInr": 83.5,
+  "extraSteamingCostPerNmUsd": 0.85,
+  "demurrageRatePerDayUsd": 18000,
+  "transhipCostPerTonUsd": 1.45,
+  "safetyMarginDays": 0.25,
+  "notes": "Parameters updated from central procurement; used to compute extra steaming and bunker impact in estimates.",
+  "portDistancesNm": {
+    "PARADIP_VIZAG": 280,
+    "PARADIP_GANGAVARAM": 310,
+    "PARADIP_HALDIA": 180,
+    "PARADIP_GOPALPUR": 120,
+    "VIZAG_GANGAVARAM": 35,
+    "VIZAG_HALDIA": 450,
+    "VIZAG_GOPALPUR": 160,
+    "GANGAVARAM_HALDIA": 480,
+    "GANGAVARAM_GOPALPUR": 190,
+    "HALDIA_GOPALPUR": 300,
+    "HALDIA_KOLKATA": 60
+  },
+  "vesselSpeedKnots": 12.5
+}

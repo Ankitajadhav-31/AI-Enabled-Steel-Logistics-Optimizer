@@ -1,0 +1,42 @@
+{
+  "approvalRequests": [
+    {
+      "requestId": "AR-20250211-001",
+      "type": "PLAN_SUBMISSION",
+      "referencePlanId": "PLAN-BASE-20250210",
+      "referencePlanVersion": "PLAN-BASE-20250210-v2",
+      "submitter": "u_planner_002",
+      "submitterRole": "PLANNER",
+      "createdAt": "2025-02-11T10:35:00Z",
+      "description": "Submit v2 after rake adjustments and small ETA shift (+12h) at PARADIP.",
+      "status": "PENDING",
+      "requiredApprovals": [{ "role": "MANAGER", "count": 1 }],
+      "approvals": [],
+      "meta": {
+        "computedCostDeltaPercent": 2.16,
+        "policyViolations": []
+      }
+    },
+    {
+      "requestId": "AR-20250212-001",
+      "type": "EXCEPTION",
+      "referencePlanId": "PLAN-BASE-20250210",
+      "referencePlanVersion": "PLAN-BASE-20250210-v2",
+      "submitter": "u_planner_001",
+      "submitterRole": "PLANNER",
+      "createdAt": "2025-02-12T07:20:00Z",
+      "description": "Exception request: Divert MV_EASTERN_HORN to GANGAVARAM due to Haldia closure. Estimated extra steaming + port fees.",
+      "status": "PENDING",
+      "requiredApprovals": [
+        { "role": "PORT_OPS", "count": 1 },
+        { "role": "MANAGER", "count": 1 }
+      ],
+      "approvals": [],
+      "meta": {
+        "computedCostDeltaPercent": 7.8,
+        "policyViolations": ["Haldia sequence ok? false"],
+        "suggestedEscalation": "SUPER_ADMIN"
+      }
+    }
+  ]
+}

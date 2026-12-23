@@ -1,0 +1,44 @@
+[
+  {
+    "supplierCode": "AUS_SUPPLIER_1",
+    "supplierName": "Queensland Coal Exporters Pty Ltd",
+    "loadPort": "HAYPOINT_AUS",
+    "shipmentRef": "STEM-AUS-20250210-0001",
+    "vesselName": "MV PACIFIC HAWK",
+    "voyageNo": "VP2541",
+    "parcelId": "PCL-0001",
+    "parcelSizeTons": 53000,
+    "cargoType": "COKING_COAL",
+    "contractLaydays": 15,
+    "etaAtLoadPort": "2025-02-12",
+    "remarks": "PCI grade, subject to moisture test"
+  },
+  {
+    "supplierCode": "AUS_SUPPLIER_2",
+    "supplierName": "Northern Coal Traders",
+    "loadPort": "DALRYMPLE_BAY",
+    "shipmentRef": "STEM-AUS-20250212-0002",
+    "vesselName": "MV OCEAN STAR",
+    "voyageNo": "OS-874",
+    "parcelId": "PCL-0002",
+    "parcelSizeTons": 60000,
+    "cargoType": "COKING_COAL",
+    "contractLaydays": 18,
+    "etaAtLoadPort": "2025-02-14",
+    "remarks": "Split parcels OK"
+  },
+  {
+    "supplierCode": "IDN_SUPPLIER_1",
+    "supplierName": "Kalimantan Minerals",
+    "loadPort": "BONTANG_IDN",
+    "shipmentRef": "STEM-IDN-20250208-0003",
+    "vesselName": "MV EASTERN HORN",
+    "voyageNo": "EH-112",
+    "parcelId": "PCL-0003",
+    "parcelSizeTons": 42000,
+    "cargoType": "LIMESTONE",
+    "contractLaydays": 10,
+    "etaAtLoadPort": "2025-02-09",
+    "remarks": "Limestone for flux; CaO specified"
+  }
+]

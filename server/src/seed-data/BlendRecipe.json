@@ -1,0 +1,57 @@
+[
+  {
+    "recipeId": "BR-PLANT-A-PCI",
+    "name": "PLANT_A - High CV Blend",
+    "plantId": "PLANT_A",
+    "productType": "COAL",
+    "components": [
+      { "gradeCode": "PCI-6", "minPct": 0.30, "maxPct": 0.80 },
+      { "gradeCode": "PCI-5", "minPct": 0.20, "maxPct": 0.70 },
+      { "gradeCode": "COKING-LOWASH", "minPct": 0.00, "maxPct": 0.40 }
+    ],
+    "computedTarget": {
+      "ash_pct": 12.0,
+      "cv_kcal_kg": 6500,
+      "sulfur_pct": 0.8
+    },
+    "allowed": true,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true,
+    "notes": "Typical blend: combine higher CV PCI grades with small percentage of low-ash coking coal."
+  },
+  {
+    "recipeId": "BR-PLANT-B-GENERIC",
+    "name": "PLANT_B - Generic Blend",
+    "plantId": "PLANT_B",
+    "productType": "COAL",
+    "components": [
+      { "gradeCode": "PCI-5", "minPct": 0.40, "maxPct": 0.90 },
+      { "gradeCode": "PCI-4", "minPct": 0.10, "maxPct": 0.60 }
+    ],
+    "computedTarget": {
+      "ash_pct": 14.0,
+      "cv_kcal_kg": 6200,
+      "sulfur_pct": 1.0
+    },
+    "allowed": true,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true
+  },
+  {
+    "recipeId": "BR-PLANT-E-LIMESTONE",
+    "name": "PLANT_E - Limestone Mix",
+    "plantId": "PLANT_E",
+    "productType": "LIMESTONE",
+    "components": [
+      { "gradeCode": "LIM-52", "minPct": 0.50, "maxPct": 1.0 },
+      { "gradeCode": "LIM-50", "minPct": 0.0, "maxPct": 0.50 }
+    ],
+    "computedTarget": {
+      "caO_pct": 50.0,
+      "purity_pct": 90.0
+    },
+    "allowed": true,
+    "effectiveFrom": "2025-01-01T00:00:00Z",
+    "isActive": true
+  }
+]

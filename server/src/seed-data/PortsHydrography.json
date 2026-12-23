@@ -1,0 +1,43 @@
+[
+  {
+    "portCode": "PARADIP",
+    "name": "Paradip Port",
+    "country": "IN",
+    "maxDraughtM": 18.0,
+    "category": "DEEP_WATER",
+    "lighteringCapable": true,
+    "requiresLightering": false,
+    "notes": "Handles fully loaded capesize coal vessels; preferred lightering port for Haldia voyages."
+  },
+  {
+    "portCode": "GANGAVARAM",
+    "name": "Gangavaram Port",
+    "country": "IN",
+    "maxDraughtM": 20.0,
+    "category": "DEEP_WATER",
+    "lighteringCapable": true,
+    "requiresLightering": false,
+    "notes": "Deep-water private port with strong coal handling capability."
+  },
+  {
+    "portCode": "VIZAG",
+    "name": "Visakhapatnam Port",
+    "country": "IN",
+    "maxDraughtM": 16.5,
+    "category": "DEEP_WATER",
+    "lighteringCapable": true,
+    "requiresLightering": false,
+    "notes": "Major coal discharge port on east coast; suitable for partial discharge before Haldia."
+  },
+  {
+    "portCode": "HALDIA",
+    "name": "Haldia Dock Complex",
+    "country": "IN",
+    "maxDraughtM": 8.5,
+    "category": "SHALLOW_TIDAL",
+    "lighteringCapable": false,
+    "requiresLightering": true,
+    "lighteringPorts": ["PARADIP", "GANGAVARAM", "VIZAG"],
+    "notes": "Draft and tidal restrictions require prior lightering at deep-water ports for large coal vessels."
+  }
+]

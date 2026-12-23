@@ -1,0 +1,47 @@
+[
+  {
+    "planId": "PLAN-BASE-20250210",
+    "name": "February Bulk Coal - Base",
+    "currentVersionId": "PLAN-BASE-20250210-v2",
+    "status": "ACTIVE",
+    "lastUpdated": "2025-02-12T07:30:00Z",
+    "tags": ["monthly", "coal"],
+    "owners": ["u_planner_001"],
+    "coverage": {
+      "plants": ["JAMSHEDPUR_PLANT", "DURGAPUR_PLANT"],
+      "ports": ["PARADIP", "HALDIA"]
+    },
+    "activeFrom": "2025-02-12T08:00:00Z",
+    "activeTo": null
+  },
+  {
+    "planId": "PLAN-SPECIAL-20250301",
+    "name": "Emergency Divert Plan March",
+    "currentVersionId": null,
+    "status": "DRAFT",
+    "lastUpdated": "2025-02-28T16:12:00Z",
+    "tags": ["contingency"],
+    "owners": ["u_planner_002"],
+    "coverage": {
+      "plants": ["RANCHI_STEEL_PLANT"],
+      "ports": ["GANGAVARAM", "VIZAG"]
+    },
+    "activeFrom": null,
+    "activeTo": null
+  },
+  {
+    "planId": "PLAN-WEEKLY-20250218",
+    "name": "Weekly Limestone Dispatch Week 7",
+    "currentVersionId": "PLAN-WEEKLY-20250218-v1",
+    "status": "COMPLETED",
+    "lastUpdated": "2025-02-20T09:45:00Z",
+    "tags": ["limestone", "weekly"],
+    "owners": ["u_planner_001"],
+    "coverage": {
+      "plants": ["DURGAPUR_PLANT"],
+      "ports": ["KOLKATA", "HALDIA"]
+    },
+    "activeFrom": "2025-02-18T00:00:00Z",
+    "activeTo": "2025-02-20T09:00:00Z"
+  }
+]

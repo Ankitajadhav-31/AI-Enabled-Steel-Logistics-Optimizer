@@ -1,0 +1,32 @@
+[
+  {
+    "rakeId": "RAKE-BOXN-001",
+    "portCode": "PARADIP",
+    "availableFrom": "2025-02-15T06:00:00Z",
+    "availableUntil": "2025-02-16T20:00:00Z",
+    "status": "AVAILABLE",
+    "comment": "Rake free after maintenance"
+  },
+  {
+    "rakeId": "RAKE-BOXN-002",
+    "portCode": "HALDIA",
+    "availableFrom": "2025-02-16T08:00:00Z",
+    "availableUntil": "2025-02-16T23:00:00Z",
+    "status": "AVAILABLE"
+  },
+  {
+    "rakeId": "RAKE-BOBRN-001",
+    "portCode": "VIZAG",
+    "availableFrom": "2025-02-15T12:00:00Z",
+    "availableUntil": "2025-02-17T12:00:00Z",
+    "status": "AVAILABLE"
+  },
+  {
+    "rakeId": "RAKE-BOXN-003",
+    "portCode": "GANGAVARAM",
+    "availableFrom": "2025-02-17T04:00:00Z",
+    "availableUntil": "2025-02-18T22:00:00Z",
+    "status": "MAINTENANCE",
+    "comment": "Scheduled bogie check"
+  }
+]

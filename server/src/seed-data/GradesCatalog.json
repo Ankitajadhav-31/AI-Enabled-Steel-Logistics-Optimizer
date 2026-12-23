@@ -1,0 +1,43 @@
+[
+  {
+    "gradeCode": "PCI-6",
+    "productType": "COAL",
+    "typicalAshPct": 10.0,
+    "typicalCvKcalKg": 6700,
+    "typicalSulfurPct": 0.6,
+    "notes": "Pulverized coal injection grade, high CV"
+  },
+  {
+    "gradeCode": "PCI-5",
+    "productType": "COAL",
+    "typicalAshPct": 12.5,
+    "typicalCvKcalKg": 6520,
+    "typicalSulfurPct": 0.9
+  },
+  {
+    "gradeCode": "COKING-LOWASH",
+    "productType": "COAL",
+    "typicalAshPct": 8.5,
+    "typicalCvKcalKg": 6900,
+    "typicalSulfurPct": 0.5
+  },
+  {
+    "gradeCode": "PCI-4",
+    "productType": "COAL",
+    "typicalAshPct": 14.0,
+    "typicalCvKcalKg": 6300,
+    "typicalSulfurPct": 1.1
+  },
+  {
+    "gradeCode": "LIM-52",
+    "productType": "LIMESTONE",
+    "typicalCaOPct": 52.0,
+    "typicalPurityPct": 93.0
+  },
+  {
+    "gradeCode": "LIM-50",
+    "productType": "LIMESTONE",
+    "typicalCaOPct": 50.0,
+    "typicalPurityPct": 90.0
+  }
+]

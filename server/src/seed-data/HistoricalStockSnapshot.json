@@ -1,0 +1,44 @@
+[
+  {
+    "snapshotId": "STOCKSNAP-PAR-20250210",
+    "portCode": "PARADIP",
+    "snapshotDate": "2025-02-10T00:00:00Z",
+    "lots": [
+      {
+        "lotId": "LOT-PAR-PCI6-20250210-001",
+        "tons": 25000,
+        "grade": "PCI-6",
+        "arrivalAtPort": "2025-02-10T06:00:00Z"
+      },
+      {
+        "lotId": "LOT-PAR-PCI5-20250204-002",
+        "tons": 30000,
+        "grade": "PCI-5",
+        "arrivalAtPort": "2025-02-04T07:30:00Z"
+      },
+      {
+        "lotId": "LOT-PAR-LIM-50-20250202-001",
+        "tons": 12000,
+        "grade": "LIM-50",
+        "arrivalAtPort": "2025-02-02T04:40:00Z"
+      }
+    ],
+    "totalTons": 67000,
+    "snapshotType": "PORT_STOCK"
+  },
+  {
+    "snapshotId": "STOCKSNAP-HAL-20250209",
+    "portCode": "HALDIA",
+    "snapshotDate": "2025-02-09T00:00:00Z",
+    "lots": [
+      {
+        "lotId": "LOT-HAL-COKLOW-20250208-001",
+        "tons": 18000,
+        "grade": "COKING-LOWASH",
+        "arrivalAtPort": "2025-02-08T11:20:00Z"
+      }
+    ],
+    "totalTons": 18000,
+    "snapshotType": "PORT_STOCK"
+  }
+]

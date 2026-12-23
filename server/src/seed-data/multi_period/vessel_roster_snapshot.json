@@ -1,0 +1,26 @@
+[
+  {
+    "vesselId": "MV_PACIFIC_01",
+    "voyageNo": "VP2541",
+    "etaWindowStart": "2025-02-15T00:00:00Z",
+    "etaWindowEnd": "2025-02-17T23:59:00Z",
+    "typicalParcelTons": 32000,
+    "preferredPorts": ["PARADIP", "HALDIA"]
+  },
+  {
+    "vesselId": "MV_OCEAN_STAR",
+    "voyageNo": "OS-874",
+    "etaWindowStart": "2025-02-16T00:00:00Z",
+    "etaWindowEnd": "2025-02-18T23:59:00Z",
+    "typicalParcelTons": 60000,
+    "preferredPorts": ["VIZAG"]
+  },
+  {
+    "vesselId": "MV_EASTERN_HORN",
+    "voyageNo": "EH-112",
+    "etaWindowStart": "2025-02-20T00:00:00Z",
+    "etaWindowEnd": "2025-02-23T23:59:00Z",
+    "typicalParcelTons": 40000,
+    "preferredPorts": ["GANGAVARAM", "PARADIP"]
+  }
+]

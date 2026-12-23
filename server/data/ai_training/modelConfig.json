@@ -1,0 +1,42 @@
+{
+  "delayModel": {
+    "modelName": "port_delay_xgb_v1",
+    "target": "waitHours",
+    "features": [
+      "parcelTons",
+      "vesselType",
+      "prevPortDelayHours",
+      "berthOccupancyPct",
+      "portCongestionScore",
+      "avgDischargeRateTpd",
+      "craneAvailabilityPct",
+      "month",
+      "dayOfWeek",
+      "windMaxKts_24h",
+      "waveMaxM_24h",
+      "visibilityAvgKm_24h"
+    ],
+    "trainTestSplit": 0.8,
+    "quantiles": [0.1, 0.5, 0.9]
+  },
+  "demurrageModel": {
+    "modelName": "demurrage_xgb_v1",
+    "target": "demurrageUsd",
+    "features": [
+      "predictedWaitHours",
+      "parcelTons",
+      "demurrageRateUsdPerDay",
+      "vesselType",
+      "berthOccupancyPct",
+      "portCongestionScore",
+      "bunkerUsdPerTon",
+      "charterUsdPerDay"
+    ],
+    "trainTestSplit": 0.8
+  },
+  "retrainIntervalDays": 14,
+  "driftAlertThresholdPctIncreaseMAE": 20,
+  "predictionCacheTTLMinutes": 10,
+  "demurrageRateUsdPerDay": 18000,
+  "usdToInrRate": 83.2
+}

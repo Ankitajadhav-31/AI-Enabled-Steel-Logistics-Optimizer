@@ -1,0 +1,19 @@
+[
+  {
+    "requestId": "AR-20250211-001",
+    "type": "PLAN_SUBMISSION",
+    "referencePlanId": "PLAN-BASE-20250210",
+    "referencePlanVersion": "PLAN-BASE-20250210-v2",
+    "submitter": "u_planner_002",
+    "submitterRole": "PLANNER",
+    "createdAt": "2025-02-11T10:30:00Z",
+    "description": "Submit v2 after rake adjustments and ETA shifts",
+    "status": "PENDING",
+    "requiredApprovals": [{ "role": "MANAGER", "count": 1 }],
+    "approvals": [],
+    "meta": {
+      "computedCostDeltaPercent": 2.16,
+      "policyViolations": []
+    }
+  }
+]

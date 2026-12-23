@@ -1,0 +1,42 @@
+[
+  {
+    "lineupId": "VL-PAR-20250215-001",
+    "portCode": "PARADIP",
+    "vessels": [
+      {
+        "vesselName": "MV PACIFIC HAWK",
+        "imo": "IMO1234567",
+        "voyageNo": "VP2541",
+        "eta": "2025-02-15T18:00:00Z",
+        "etd": "2025-02-17T08:00:00Z",
+        "parcelRefs": ["PCL-0001"]
+      },
+      {
+        "vesselName": "MV OCEAN STAR",
+        "imo": "IMO7654321",
+        "voyageNo": "OS-874",
+        "eta": "2025-02-16T04:00:00Z",
+        "etd": "2025-02-18T12:00:00Z",
+        "parcelRefs": ["PCL-0002"]
+      }
+    ],
+    "createdAt": "2025-02-12T06:00:00Z",
+    "source": "AGENT_LINEUP_FEED"
+  },
+  {
+    "lineupId": "VL-HAL-20250218-001",
+    "portCode": "HALDIA",
+    "vessels": [
+      {
+        "vesselName": "MV EASTERN HORN",
+        "imo": "IMO9988776",
+        "voyageNo": "EH-112",
+        "eta": "2025-02-18T09:00:00Z",
+        "etd": "2025-02-20T20:00:00Z",
+        "parcelRefs": ["PCL-0003"]
+      }
+    ],
+    "createdAt": "2025-02-13T05:00:00Z",
+    "source": "PORT_AUTHORITY_FEED"
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "planId": "PLAN-BASE-20250210",
+  "planVersionId": "PLAN-BASE-20250210-v2",
+  "vesselCalls": [
+    {
+      "vesselId": "MV_PACIFIC_01",
+      "voyageNo": "VP2541",
+      "eta": "2025-02-15T18:00:00Z",
+      "calls": [
+        {
+          "portCode": "PARADIP",
+          "callOrder": 1,
+          "dischargeTons": 32000
+        },
+        {
+          "portCode": "HALDIA",
+          "callOrder": 2,
+          "dischargeTons": 21000
+        }
+      ]
+    },
+    {
+      "vesselId": "MV_OCEAN_STAR",
+      "voyageNo": "OS-874",
+      "eta": "2025-02-16T04:00:00Z",
+      "calls": [
+        {
+          "portCode": "VIZAG",
+          "callOrder": 1,
+          "dischargeTons": 60000
+        }
+      ]
+    }
+  ],
+  "rakeRequirements": [
+    {
+      "portCode": "PARADIP",
+      "requiredRakes": 7
+    },
+    {
+      "portCode": "HALDIA",
+      "requiredRakes": 3
+    },
+    {
+      "portCode": "VIZAG",
+      "requiredRakes": 9
+    }
+  ]
+}

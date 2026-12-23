@@ -1,0 +1,41 @@
+{
+  "planId": "PLAN-BASE-20250210",
+  "totalCostInr": 154200000,
+  "components": {
+    "oceanFreightInr": 82000000,
+    "portHandlingInr": 18500000,
+    "railwayFreightInr": 32000000,
+    "demurrageInr": 12000000,
+    "storageInr": 3150000,
+    "otherInr": 500000
+  },
+  "perVessel": [
+    {
+      "vesselId": "MV_PACIFIC_01",
+      "oceanFreightInr": 30000000,
+      "portHandlingInr": 7000000,
+      "railwayFreightInr": 12000000,
+      "demurrageInr": 5000000,
+      "storageInr": 1200000,
+      "totalInr": 55700000
+    },
+    {
+      "vesselId": "MV_OCEAN_STAR",
+      "oceanFreightInr": 36000000,
+      "portHandlingInr": 6000000,
+      "railwayFreightInr": 15000000,
+      "demurrageInr": 4000000,
+      "storageInr": 1200000,
+      "totalInr": 62200000
+    },
+    {
+      "vesselId": "MV_EASTERN_HORN",
+      "oceanFreightInr": 16000000,
+      "portHandlingInr": 5500000,
+      "railwayFreightInr": 5000000,
+      "demurrageInr": 3000000,
+      "storageInr": 750000,
+      "totalInr": 30350000
+    }
+  ]
+}

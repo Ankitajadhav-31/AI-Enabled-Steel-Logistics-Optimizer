@@ -1,0 +1,69 @@
+[
+  {
+    "matchId": "MATCH-PLAN-20250210-1",
+    "planId": "PLAN-BASE-20250210",
+    "versionId": "PLAN-BASE-20250210-v2",
+    "runId": "RUN-20250211-1010",
+    "vesselId": "MV_PACIFIC_01",
+    "planned": {
+      "eta": "2025-02-15T18:00:00Z",
+      "plannedStart": "2025-02-15T20:00:00Z",
+      "plannedEnd": "2025-02-16T10:00:00Z",
+      "plannedTons": 32000,
+      "plannedRakes": 7,
+      "plannedDemurrageInr": 200000
+    },
+    "actual": {
+      "arrivalAt": "2025-02-15T22:20:00Z",
+      "berthAt": "2025-02-15T22:45:00Z",
+      "startDischargeAt": "2025-02-16T00:30:00Z",
+      "endDischargeAt": "2025-02-16T10:50:00Z",
+      "departureAt": "2025-02-16T21:00:00Z",
+      "actualTons": 32000,
+      "actualRakes": 7,
+      "demurrageInr": 1500000
+    },
+    "deltas": {
+      "etaDriftHours": 4.3333333333,
+      "dischargeHours": 10.3333333333,
+      "tonDelta": 0,
+      "costDeltaInr": 1300000
+    },
+    "rootCauses": ["ETA_DRIFT"],
+    "status": "PENDING_RECONCILE",
+    "createdAt": "2025-02-17T10:00:00Z"
+  },
+  {
+    "matchId": "MATCH-PLAN-20250210-2",
+    "planId": "PLAN-BASE-20250210",
+    "versionId": "PLAN-BASE-20250210-v2",
+    "runId": "RUN-20250211-1010",
+    "vesselId": "MV_OCEAN_STAR",
+    "planned": {
+      "eta": "2025-02-16T04:00:00Z",
+      "plannedStart": "2025-02-16T06:00:00Z",
+      "plannedEnd": "2025-02-17T06:00:00Z",
+      "plannedTons": 60000,
+      "plannedRakes": 9,
+      "plannedDemurrageInr": 300000
+    },
+    "actual": {
+      "arrivalAt": "2025-02-16T03:50:00Z",
+      "startDischargeAt": "2025-02-16T06:00:00Z",
+      "endDischargeAt": "2025-02-17T06:30:00Z",
+      "departureAt": "2025-02-17T09:00:00Z",
+      "actualTons": 60000,
+      "actualRakes": 9,
+      "demurrageInr": 1200000
+    },
+    "deltas": {
+      "etaDriftHours": -0.1666666667,
+      "dischargeHours": 24.5,
+      "tonDelta": 0,
+      "costDeltaInr": 900000
+    },
+    "rootCauses": ["UNLOADING_RATE"],
+    "status": "PENDING_RECONCILE",
+    "createdAt": "2025-02-17T10:15:00Z"
+  }
+]

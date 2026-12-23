@@ -1,0 +1,38 @@
+{
+  "planId": "MP-202502",
+  "name": "Feb 2025 Monthly Allocation - Coal",
+  "periodStart": "2025-02-01",
+  "periodEnd": "2025-02-28",
+  "createdBy": "u_planner_001",
+  "status": "DRAFT",
+  "tags": ["monthly", "coal"],
+  "allocationLines": [
+    {
+      "lineId": "MP-202502-L1",
+      "plantId": "DURGAPUR_PLANT",
+      "portPreference": ["PARADIP", "HALDIA"],
+      "monthlyTons": 180000,
+      "priority": 1,
+      "qualitySpec": { "ashPctMax": 12 },
+      "notes": "Main feed for blast furnaces"
+    },
+    {
+      "lineId": "MP-202502-L2",
+      "plantId": "JAMSHEDPUR_PLANT",
+      "portPreference": ["PARADIP", "GOPALPUR"],
+      "monthlyTons": 90000,
+      "priority": 2,
+      "qualitySpec": { "ashPctMax": 14 },
+      "notes": "Supplementary feed"
+    },
+    {
+      "lineId": "MP-202502-L3",
+      "plantId": "RANCHI_STEEL_PLANT",
+      "portPreference": ["GANGAVARAM", "VIZAG"],
+      "monthlyTons": 60000,
+      "priority": 3,
+      "qualitySpec": { "ashPctMax": 13 },
+      "notes": "Emergency divert coverage"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "disputeId": "DISP-20250221-01",
+    "relatedRunId": "RUN-20250211-1010",
+    "vesselId": "MV_PACIFIC_01",
+    "portCode": "PARADIP",
+    "disputeRaisedBy": "u_planner_002",
+    "raisedAt": "2025-02-21T08:12:00Z",
+    "claimedAmountInr": 180000,
+    "supportingDocs": [
+      "weighment-slip-12345.pdf",
+      "port-note-567.pdf"
+    ],
+    "status": "OPEN",
+    "resolutionNotes": null,
+    "settledAmountInr": null,
+    "settledAt": null,
+    "auditors": ["u_auditor"],
+    "comments": [
+      {
+        "user": "u_planner_002",
+        "timestamp": "2025-02-21T08:12:00Z",
+        "comment": "Port charged 6h demurrage but vessel was ready to berth. Requesting review."
+      }
+    ]
+  },
+  {
+    "disputeId": "DISP-20250218-02",
+    "relatedRunId": "RUN-20250212-0705",
+    "vesselId": "MV_EASTERN_HORN",
+    "portCode": "GANGAVARAM",
+    "disputeRaisedBy": "u_finance_001",
+    "raisedAt": "2025-02-18T11:30:00Z",
+    "claimedAmountInr": 450000,
+    "supportingDocs": [
+      "invoice-GVR-8821.pdf",
+      "berth-log-feb18.pdf"
+    ],
+    "status": "UNDER_REVIEW",
+    "resolutionNotes": "Reviewing with port authority",
+    "settledAmountInr": null,
+    "settledAt": null,
+    "auditors": ["u_auditor", "u_finance_manager"],
+    "comments": [
+      {
+        "user": "u_finance_001",
+        "timestamp": "2025-02-18T11:30:00Z",
+        "comment": "Excessive demurrage charged. Vessel was delayed due to port equipment failure."
+      },
+      {
+        "user": "u_auditor",
+        "timestamp": "2025-02-19T09:15:00Z",
+        "comment": "Requested clarification from port ops. Awaiting response."
+      }
+    ]
+  }
+]

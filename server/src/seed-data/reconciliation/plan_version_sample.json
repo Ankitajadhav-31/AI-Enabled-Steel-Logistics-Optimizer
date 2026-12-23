@@ -1,0 +1,52 @@
+{
+  "planId": "PLAN-BASE-20250210",
+  "versionId": "PLAN-BASE-20250210-v2",
+  "runId": "RUN-20250211-1010",
+  "createdAt": "2025-02-11T10:30:00Z",
+  "planSnapshot": {
+    "vesselCalls": [
+      {
+        "vesselId": "MV_PACIFIC_01",
+        "voyageNo": "VP2541",
+        "eta": "2025-02-15T18:00:00Z",
+        "calls": [
+          {
+            "portCode": "PARADIP",
+            "callOrder": 1,
+            "plannedStart": "2025-02-15T20:00:00Z",
+            "plannedEnd": "2025-02-16T10:00:00Z",
+            "plannedTons": 32000,
+            "plannedRakes": 7
+          }
+        ],
+        "plannedTotalTons": 32000
+      },
+      {
+        "vesselId": "MV_OCEAN_STAR",
+        "voyageNo": "OS-874",
+        "eta": "2025-02-16T04:00:00Z",
+        "calls": [
+          {
+            "portCode": "VIZAG",
+            "callOrder": 1,
+            "plannedStart": "2025-02-16T06:00:00Z",
+            "plannedEnd": "2025-02-17T06:00:00Z",
+            "plannedTons": 60000,
+            "plannedRakes": 9
+          }
+        ],
+        "plannedTotalTons": 60000
+      }
+    ],
+    "costBreakdown": {
+      "totalCostInr": 56920000,
+      "components": {
+        "oceanFreightInr": 30300000,
+        "portHandlingInr": 7400000,
+        "railwayFreightInr": 12200000,
+        "demurrageInr": 5400000,
+        "storageInr": 1300000
+      }
+    }
+  }
+}
